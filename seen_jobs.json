@@ -2578,65 +2578,49 @@
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-26T10:47:21",
-      "last_run": "2026-11-28T10:29:44",
+      "last_run": "2026-11-28T18:21:35",
       "last_error": "",
       "last_ok_count": 53
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-11-28T10:30:26",
-      "last_run": "2026-11-28T10:30:26",
+      "last_ok_at": "2026-11-28T18:22:12",
+      "last_run": "2026-11-28T18:22:12",
       "last_error": "",
       "last_ok_count": 44
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-28T10:32:03",
+      "last_run": "2026-11-28T18:23:49",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-27T02:29:11",
-      "last_run": "2026-11-28T10:33:40",
+      "last_run": "2026-11-28T18:25:26",
       "last_error": "",
       "last_ok_count": 28
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-28T10:33:40",
+      "last_run": "2026-11-28T18:25:26",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-11-28T10:34:25",
-      "last_run": "2026-11-28T10:34:25",
+      "last_ok_at": "2026-11-28T18:26:18",
+      "last_run": "2026-11-28T18:26:18",
       "last_error": "",
-      "last_ok_count": 1143
+      "last_ok_count": 1142
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Software Engineer",
-        "company": "Stripe",
-        "url": "https://stripe.com/jobs/search?gh_jid=8421452",
-        "date": "2026-11-27",
-        "location": "South San Francisco, CA",
-        "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h2><strong>What you’ll do</strong></h2> <h3><strong>Responsibilities</strong></h3> <ul> <li>Build the core infrastructure used by the product teams to build and operate their services.&nbsp;</li> <li>Manage the core cloud infrastructure that powers Stripe’s host lifecycle management and health monitoring.&nbsp;</li> <li>Play a key leadership role to build resilient infrastructure that scales our business and achieves a best-in-class price/performance ratio.</li> <li>Build great customer experience for internal Stripe teams and play a key role in enabling Stripe’s infrastructure to power all of our products, globally and on a scale.&nbsp;</li> <li>Contribute to team strategy, roadmap, tooling, process, and culture.&nbsp;</li> <li>Scope, design, implement, and deploy robust solutions, making appropriate tradeoffs between reliability, throughput, latency, resiliency, engineering velocity and cost.&nbsp;</li> <li>Innovate, design and implement software solutions that contribute towards improvement in infrastructure resiliency, reliability, efficiency and management at scale.&nbsp;</li> <li>Uphold our high engineering standards and improve our codebase and processes.&nbsp;</li> <li>Perform regular on call duties to maintain system uptime and help mitigate incidents.&nbsp;</li> <li>Conduct technical interviews for the role of Software Engineer and assess candidate qualifications.</li> </ul> <h2><strong>Who you are</strong></h2> <h3><strong>Minimum requirements</strong></h3> <p>Must have a Bachelor's degree or foreign equivalent in Computer Science, Software Engineering, Computer Engineering, Data Science, or a related field, plus 4 years of experience in Software Development.</p> <p>Must also have 3 years of experience in each of the following:</p> <ul> <li>Writing code in programming languages including GO, Java and C/C++;</li> <li>Writing well factored algorithm and using data structure and algorithm;</li> <li>Contributing or building large scale distributed systems;</li> <li>Experience in infrastructure on one or more of AWS, Azure, or GCP;</li> <li>Working with AWS, Kubernetes, and infrastructure-as-code (Terraform);</li> <li>Python; and</li> <li>Databases including Postgres and AWS Aurora.</li> </ul> <p>&nbsp;</p> <p>Salary: $193,149.00 - $285,600.00/yr.</p> <p>This salary range represents the base salary range for the role and any sales commissions/sales bonuses targe",
-        "salary": "",
-        "source": "ATS·Greenhouse·stripe",
-        "id": "b7795762b83dffbb71ee80df",
-        "score": 70,
-        "reasons": [
-          "description: azure + infrastructure as code"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-11-27"
+    "buffer": [],
+    "last_sent_date": "2026-11-28"
   },
   "market": {
     "week": "2026-W48",
