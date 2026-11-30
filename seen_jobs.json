@@ -2577,45 +2577,45 @@
   "health": {
     "dreamjob_api": {
       "failures": 0,
-      "last_ok_at": "2026-11-26T10:47:21",
-      "last_run": "2026-11-30T02:27:48",
+      "last_ok_at": "2026-11-30T12:00:48",
+      "last_run": "2026-11-30T12:00:48",
       "last_error": "",
-      "last_ok_count": 53
+      "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T02:28:22",
-      "last_run": "2026-11-30T02:28:22",
+      "last_ok_at": "2026-11-30T12:01:25",
+      "last_run": "2026-11-30T12:01:25",
       "last_error": "",
-      "last_ok_count": 43
+      "last_ok_count": 44
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-30T02:29:58",
+      "last_run": "2026-11-30T12:03:01",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
-      "last_ok_at": "2026-11-27T02:29:11",
-      "last_run": "2026-11-30T02:31:35",
+      "last_ok_at": "2026-11-30T12:04:26",
+      "last_run": "2026-11-30T12:04:26",
       "last_error": "",
-      "last_ok_count": 28
+      "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-30T02:31:35",
+      "last_run": "2026-11-30T12:04:26",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T02:32:26",
-      "last_run": "2026-11-30T02:32:26",
+      "last_ok_at": "2026-11-30T12:05:16",
+      "last_run": "2026-11-30T12:05:16",
       "last_error": "",
-      "last_ok_count": 1142
+      "last_ok_count": 1146
     }
   },
   "digest": {
@@ -2690,7 +2690,15 @@
       "711032963108302b6b1ce762",
       "efd2c06544dce083c31f68d6",
       "aa4f75797069526182bd2436",
-      "27ebb71bbd5ecdcbfb53b1dd"
+      "27ebb71bbd5ecdcbfb53b1dd",
+      "66bce95b9409453999441e3b",
+      "031601d2c6479df42e30a7a0",
+      "29012cf3af675dc641b65f17",
+      "af97816a2d1dc09c4d1726f0",
+      "c05d01175fd770a286b1fea3",
+      "3dc51c69ba9fbf2202e6952b",
+      "ca5c6b2a684c63b24757df22",
+      "a534aae94bd7edd0814d4253"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
@@ -2714,22 +2722,23 @@
       "Discord": 5,
       "Duolingo": 1,
       "swile": 2,
-      "veepee": 2
+      "veepee": 3,
+      "Inconnu": 7
     },
     "skills": {
       "aws": 14,
-      "azure": 16,
-      "cloud": 47,
+      "azure": 17,
+      "cloud": 50,
       "azure ad": 1,
       "entra id": 1,
       "cloud engineer": 5,
       "gcp": 11,
       "azure devops": 3,
       "ci/cd": 14,
-      "devops": 13,
+      "devops": 14,
       "cloud security": 5,
-      "iam": 6,
-      "security": 37,
+      "iam": 7,
+      "security": 41,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
@@ -2745,7 +2754,7 @@
       "devops engineer": 2,
       "cloud architect": 1,
       "cloud security engineer": 1,
-      "security engineer": 9,
+      "security engineer": 10,
       "identity and access management": 2
     },
     "sources": {
@@ -2763,10 +2772,11 @@
       "ATS·Greenhouse·discord": 5,
       "ATS·Greenhouse·duolingo": 1,
       "ATS·Lever·swile": 2,
-      "ATS·Lever·veepee": 2
+      "ATS·Lever·veepee": 3,
+      "Dreamjob": 7
     },
     "salaries": [],
-    "total": 66,
+    "total": 74,
     "prev": {
       "week": "2026-W48",
       "companies": {
@@ -2855,7 +2865,7 @@
       "salaries": [],
       "total": 103
     },
-    "prev_reported": false
+    "prev_reported": true
   },
   "contacts": {
     "cloudflare": {
