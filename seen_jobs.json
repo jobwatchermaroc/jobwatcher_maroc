@@ -2273,6 +2273,18 @@
       "score": 70,
       "seen_at": "2026-11-28T02:20:28",
       "key": "software engineer | stripe"
+    },
+    "e9c26f1f1089e239dd3f1995": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-01T01:28:12",
+      "key": "develppeur integrateur dynatrace | dxc cdg"
+    },
+    "9bec1adb81f022e8adcb6a9a": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-01T01:28:12",
+      "key": "it security specialist | hyundai global engines"
     }
   },
   "keys": {
@@ -2572,54 +2584,88 @@
     "expertise flux devops axway secure transport experimente core infra | alten maroc": "5c982b0db6f52f0154955e64",
     "stagiaire pfe infrastructure it cloud transformation digitale h f | cgi technologies et solutions maroc": "64b9a3c824699afb93e405b9",
     "ingenieur senior active directory microsoft 365 h f | cgi technologies et solutions maroc": "a416674cb34e8097d6747203",
-    "software engineer | stripe": "b7795762b83dffbb71ee80df"
+    "software engineer | stripe": "b7795762b83dffbb71ee80df",
+    "develppeur integrateur dynatrace | dxc cdg": "e9c26f1f1089e239dd3f1995",
+    "it security specialist | hyundai global engines": "9bec1adb81f022e8adcb6a9a"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-11-30T12:00:48",
+      "last_run": "2026-12-01T01:23:29",
       "last_error": "",
       "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T12:01:25",
-      "last_run": "2026-11-30T12:01:25",
+      "last_ok_at": "2026-12-01T01:24:03",
+      "last_run": "2026-12-01T01:24:03",
       "last_error": "",
-      "last_ok_count": 44
+      "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-30T12:03:01",
+      "last_run": "2026-12-01T01:25:41",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-11-30T12:04:26",
+      "last_run": "2026-12-01T01:27:19",
       "last_error": "",
       "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-11-30T12:04:26",
+      "last_run": "2026-12-01T01:27:19",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T12:05:16",
-      "last_run": "2026-11-30T12:05:16",
+      "last_ok_at": "2026-12-01T01:28:12",
+      "last_run": "2026-12-01T01:28:12",
       "last_error": "",
       "last_ok_count": 1146
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Dévelppeur/Intégrateur Dynatrace",
+        "company": "DXC - CDG",
+        "url": "https://www.rekrute.com/offre-emploi-develppeurintegrateur-dynatrace-recrutement-dxc---cdg-rabat-189125.html",
+        "date": "30/11/2026",
+        "location": "Rabat (Maroc)",
+        "description": "profile : - bac+3/5 en développement logiciel, informatique ou domaine connexe - une expérience professionnelle de 2 à 5 ans, dont au moins 1 à 2 ans sur dynatrace. - une expérience dans des environnements devops/cloud est un plus. - bonne maîtrise de java, python, ou node.js (utilisés dans les scripts ou les intégrations dynatrace). - expérience avec les api rest dynatrace pour extraire et manipuler les données. - familiarité avec aws, azure , gcp et des environnements kubernetes/docker.",
+        "source": "Rekrute",
+        "offer_id": "189125",
+        "id": "e9c26f1f1089e239dd3f1995",
+        "score": 50,
+        "reasons": [
+          "description: azure"
+        ]
+      },
+      {
+        "title": "It Security Specialist",
+        "company": "Hyundai (Global Engines)",
+        "url": "https://www.rekrute.com/offre-emploi-it-security-specialist-recrutement-hyundai-global-engines-casablanca-189117.html",
+        "date": "30/11/2026",
+        "location": "Casablanca (Maroc)",
+        "description": "une rigueur opérationnelle, une grande capacité d'analyse et un sens aigu de la communication sont essentiels. la détention de certifications type fortinet fcp, comptia security +, ccna ou des certifications microsoft security sera très appréciée. si ce défi correspond à votre expertise, n'attendez plus pour envoyer votre cv au recruteur en cliquant sur le bouton situé en bas de page.",
+        "source": "Rekrute",
+        "offer_id": "189117",
+        "id": "9bec1adb81f022e8adcb6a9a",
+        "score": 65,
+        "reasons": [
+          "security",
+          "description: security"
+        ]
+      }
+    ],
     "last_sent_date": "2026-11-28"
   },
   "market": {
@@ -2698,14 +2744,16 @@
       "c05d01175fd770a286b1fea3",
       "3dc51c69ba9fbf2202e6952b",
       "ca5c6b2a684c63b24757df22",
-      "a534aae94bd7edd0814d4253"
+      "a534aae94bd7edd0814d4253",
+      "e9c26f1f1089e239dd3f1995",
+      "9bec1adb81f022e8adcb6a9a"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
       "ALTEN Maroc": 10,
       "Bouygues Construction IT": 1,
       "AFD.Tech": 1,
-      "DXC - CDG": 1,
+      "DXC - CDG": 2,
       "Sofrecom Maroc": 2,
       "Akkodis Maroc": 1,
       "GSM AL MAGHRIB": 3,
@@ -2723,26 +2771,27 @@
       "Duolingo": 1,
       "swile": 2,
       "veepee": 3,
-      "Inconnu": 7
+      "Inconnu": 7,
+      "Hyundai (Global Engines)": 1
     },
     "skills": {
-      "aws": 14,
-      "azure": 17,
-      "cloud": 50,
+      "aws": 15,
+      "azure": 18,
+      "cloud": 51,
       "azure ad": 1,
       "entra id": 1,
       "cloud engineer": 5,
-      "gcp": 11,
+      "gcp": 12,
       "azure devops": 3,
       "ci/cd": 14,
-      "devops": 14,
+      "devops": 15,
       "cloud security": 5,
       "iam": 7,
-      "security": 41,
+      "security": 42,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
-      "kubernetes": 10,
+      "kubernetes": 11,
       "infrastructure as code": 6,
       "terraform": 9,
       "sre": 5,
@@ -2755,10 +2804,11 @@
       "cloud architect": 1,
       "cloud security engineer": 1,
       "security engineer": 10,
-      "identity and access management": 2
+      "identity and access management": 2,
+      "docker": 1
     },
     "sources": {
-      "Rekrute": 22,
+      "Rekrute": 24,
       "ATS·Greenhouse·cloudflare": 15,
       "ATS·Greenhouse·gitlab": 2,
       "ATS·Greenhouse·datadog": 3,
@@ -2776,7 +2826,7 @@
       "Dreamjob": 7
     },
     "salaries": [],
-    "total": 74,
+    "total": 76,
     "prev": {
       "week": "2026-W48",
       "companies": {
