@@ -2309,6 +2309,18 @@
       "score": 60,
       "seen_at": "2026-12-01T17:36:18",
       "key": "director identity access management engineering | mongodb"
+    },
+    "63e47d64f2dd5b98e81670f5": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 50,
+      "seen_at": "2026-12-02T14:39:54",
+      "key": "enterprise sales engineer sled | datadog"
+    },
+    "9b7c6a51a64c491c33b1d99b": {
+      "source": "ATS·Greenhouse·twilio",
+      "score": 50,
+      "seen_at": "2026-12-02T14:39:56",
+      "key": "software engineer platform access l3 | twilio"
     }
   },
   "keys": {
@@ -2614,50 +2626,52 @@
     "developpeur full stack h f | groupe label vie carrefour": "0f256892d0b7ec43692f2f27",
     "senior devops engineer | dxc cdg": "f91b70d6686969c12969cde5",
     "manager site reliability engineer | okta": "657e95c384c7c6428c40f1b4",
-    "director identity access management engineering | mongodb": "95c7fc98ba5113e88749362b"
+    "director identity access management engineering | mongodb": "95c7fc98ba5113e88749362b",
+    "enterprise sales engineer sled | datadog": "63e47d64f2dd5b98e81670f5",
+    "software engineer platform access l3 | twilio": "9b7c6a51a64c491c33b1d99b"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-12-01T17:31:38",
+      "last_run": "2026-12-02T14:35:13",
       "last_error": "",
       "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-01T17:32:15",
-      "last_run": "2026-12-01T17:32:15",
+      "last_ok_at": "2026-12-02T14:35:46",
+      "last_run": "2026-12-02T14:35:46",
       "last_error": "",
       "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-01T17:33:52",
+      "last_run": "2026-12-02T14:37:23",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-12-01T17:35:30",
+      "last_run": "2026-12-02T14:39:00",
       "last_error": "",
       "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-01T17:35:30",
+      "last_run": "2026-12-02T14:39:00",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-01T17:36:17",
-      "last_run": "2026-12-01T17:36:17",
+      "last_ok_at": "2026-12-02T14:39:52",
+      "last_run": "2026-12-02T14:39:52",
       "last_error": "",
-      "last_ok_count": 1145
+      "last_ok_count": 1147
     }
   },
   "digest": {
@@ -2721,6 +2735,36 @@
         "score": 60,
         "reasons": [
           "description: identity and access management + iam"
+        ]
+      },
+      {
+        "title": "Enterprise Sales Engineer - SLED",
+        "company": "Datadog",
+        "url": "https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903",
+        "date": "2026-12-01",
+        "location": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
+        "description": "<p>As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.</p> <p>You'll act as a trusted advisor, bridging business goals with technical solutions, and play a key role in winning new business and expanding existing accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions</li> <li>Deliver engaging product demos, technical presentations, and workshops that connect platform capabilities to customer outcomes</li> <li>Project manage technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify and cultivate technical champions within customer accounts, empowering them to advocate for Datadog adoption and drive consensus internally</li> <li>Participate actively in structured product and engineering field feedback sessions, serving as the technical voice of the customer to help shape product direction</li> <li>Maintain operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Collaborate cross-functionally with Product, Support, and GTM teams to address customer needs and resolve technical blockers</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences</li> <li>Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain technical concepts to a range of audiences</li> <li>A consultative approach to problem-solving and customer engagement</li> <li>Ability to manage multiple opportunities and priorities in a fast-paced environment</li> <li>Growth mindset by embracing change and AI tools</li> <li>Willingness to travel as needed to support customer e",
+        "salary": "",
+        "source": "ATS·Greenhouse·datadog",
+        "id": "63e47d64f2dd5b98e81670f5",
+        "score": 50,
+        "reasons": [
+          "description: azure"
+        ]
+      },
+      {
+        "title": "Software Engineer Platform Access L3",
+        "company": "Twilio",
+        "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
+        "date": "2026-12-01",
+        "location": "Remote - US",
+        "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><div><strong>See yourself at Twilio</strong></div> <div>Join the team as Twilio's next Software Engineer, Platform Access (L3).</div> <div>&nbsp;</div> <div><strong>About the job</strong></div> <div>Platform Access is part of Twilio's Cloud Native Foundations team. We build the identity and access platform engineers use to work in the cloud: federation, just-in-time (JIT) access, account vending and the guardrails around them, across a large multi-account, multi-cloud environment.</div> <div>&nbsp;</div> <div>You'll design, build and operate the systems behind that access, including:</div> <div>- Just-in-time access with approval workflows, built for reliability and least privilege</div> <div>- Account and subscription vending with access, guardrails and ownership built in</div> <div>- Modernizing and consolidating access controls into a single infrastructure-as-code source of truth</div> <div>- Developer access tooling that makes the secure path the easy path</div> <div>&nbsp;</div> <div><strong>Responsibilities</strong></div> <div>In this role, you'll:</div> <div>- Wear the customer's shoes: Build self-service access that's fast for engineers and least-privilege by default. Turn security and compliance requirements into platform features instead of tickets.</div> <div>- Be an owner: Own services and Terraform modules end to end, from design docs through code review, testing, deployment and observability (audit t",
+        "salary": "",
+        "source": "ATS·Greenhouse·twilio",
+        "id": "9b7c6a51a64c491c33b1d99b",
+        "score": 50,
+        "reasons": [
+          "description: infrastructure as code"
         ]
       }
     ],
@@ -2808,7 +2852,9 @@
       "0f256892d0b7ec43692f2f27",
       "f91b70d6686969c12969cde5",
       "657e95c384c7c6428c40f1b4",
-      "95c7fc98ba5113e88749362b"
+      "95c7fc98ba5113e88749362b",
+      "63e47d64f2dd5b98e81670f5",
+      "9b7c6a51a64c491c33b1d99b"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
@@ -2821,11 +2867,11 @@
       "GSM AL MAGHRIB": 3,
       "Cloudflare": 15,
       "GitLab": 2,
-      "Datadog": 3,
+      "Datadog": 4,
       "Okta": 2,
       "Proton": 3,
       "MongoDB": 4,
-      "Twilio": 2,
+      "Twilio": 3,
       "Stripe": 2,
       "Asana": 2,
       "Figma": 1,
@@ -2838,29 +2884,29 @@
       "Groupe Label'Vie - Carrefour": 1
     },
     "skills": {
-      "aws": 15,
-      "azure": 19,
-      "cloud": 53,
+      "aws": 16,
+      "azure": 20,
+      "cloud": 55,
       "azure ad": 1,
       "entra id": 1,
       "cloud engineer": 5,
-      "gcp": 12,
+      "gcp": 13,
       "azure devops": 3,
       "ci/cd": 16,
       "devops": 16,
       "cloud security": 5,
       "iam": 8,
-      "security": 44,
+      "security": 46,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
-      "kubernetes": 12,
-      "infrastructure as code": 7,
-      "terraform": 9,
+      "kubernetes": 13,
+      "infrastructure as code": 8,
+      "terraform": 10,
       "sre": 6,
       "gitlab ci": 2,
       "sase": 14,
-      "platform engineer": 3,
+      "platform engineer": 4,
       "devsecops": 2,
       "site reliability": 5,
       "devops engineer": 3,
@@ -2874,11 +2920,11 @@
       "Rekrute": 26,
       "ATS·Greenhouse·cloudflare": 15,
       "ATS·Greenhouse·gitlab": 2,
-      "ATS·Greenhouse·datadog": 3,
+      "ATS·Greenhouse·datadog": 4,
       "ATS·Greenhouse·okta": 2,
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 4,
-      "ATS·Greenhouse·twilio": 2,
+      "ATS·Greenhouse·twilio": 3,
       "ATS·Greenhouse·stripe": 2,
       "ATS·Greenhouse·asana": 2,
       "ATS·Greenhouse·figma": 1,
@@ -2889,7 +2935,7 @@
       "Dreamjob": 7
     },
     "salaries": [],
-    "total": 80,
+    "total": 82,
     "prev": {
       "week": "2026-W48",
       "companies": {
