@@ -2321,6 +2321,72 @@
       "score": 50,
       "seen_at": "2026-12-02T14:39:56",
       "key": "software engineer platform access l3 | twilio"
+    },
+    "5afdb62e0a525ccf4788a059": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-03T16:53:47",
+      "key": "multicloud engineer h f | dxc cdg"
+    },
+    "5d4099bfae3b68879b345d50": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-03T16:53:48",
+      "key": "expert cloud gcp aws h f | dxc cdg"
+    },
+    "7193887fb2ef97e871c20b61": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-03T16:53:48",
+      "key": "security network technical lead h f | dxc cdg"
+    },
+    "be30e0efe334c2f93651430e": {
+      "source": "ATS·Greenhouse·cloudflare",
+      "score": 100,
+      "seen_at": "2026-12-03T16:53:48",
+      "key": "senior director security engineering psirt | cloudflare"
+    },
+    "eb0c4df04cf66ac820d32d47": {
+      "source": "ATS·Greenhouse·gitlab",
+      "score": 50,
+      "seen_at": "2026-12-03T16:53:49",
+      "key": "solutions architect | gitlab"
+    },
+    "b7a0845e7d764cbb4f063b36": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 50,
+      "seen_at": "2026-12-03T16:53:49",
+      "key": "senior sales engineer socal | datadog"
+    },
+    "7d8805a1a8d00366ff5a3ffc": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 50,
+      "seen_at": "2026-12-03T16:53:49",
+      "key": "enterprise sales engineer northcentral | datadog"
+    },
+    "9641810838aca1460e1fdccc": {
+      "source": "ATS·Greenhouse·stripe",
+      "score": 70,
+      "seen_at": "2026-12-03T16:53:51",
+      "key": "channel sales executive aws | stripe"
+    },
+    "278760a6a424e55d0ce72d18": {
+      "source": "ATS·Greenhouse·stripe",
+      "score": 70,
+      "seen_at": "2026-12-03T16:53:51",
+      "key": "network engineer | stripe"
+    },
+    "b6c90a40d3a7263e592bc903": {
+      "source": "ATS·Greenhouse·asana",
+      "score": 85,
+      "seen_at": "2026-12-03T16:53:52",
+      "key": "senior security technical program manager | asana"
+    },
+    "05c09e465abfd13d239784db": {
+      "source": "ATS·Greenhouse·asana",
+      "score": 85,
+      "seen_at": "2026-12-03T16:53:52",
+      "key": "senior technical program manager security | asana"
     }
   },
   "keys": {
@@ -2431,7 +2497,7 @@
     "senior product manager browser extension | cloudflare": "5368ffd7d62e4d5a674d843f",
     "tech lead databricks f h | cgi technologies et solutions maroc": "079cdae3395ea1054979d09a",
     "senior sales engineer key accounts amer east | datadog": "ba134df1acbf12503d179bf6",
-    "senior security technical program manager | asana": "89869b70a649d195b5953e2c",
+    "senior security technical program manager | asana": "b6c90a40d3a7263e592bc903",
     "senior solutions engineer cloudflare one sase sse | cloudflare": "58b6496749cf9736cc8197b1",
     "security engineer | stripe": "40ee4a39d5b69fb6491a1eb2",
     "stage pfe | cnexia": "cfa2c788c73bdd2aba683981",
@@ -2628,50 +2694,60 @@
     "manager site reliability engineer | okta": "657e95c384c7c6428c40f1b4",
     "director identity access management engineering | mongodb": "95c7fc98ba5113e88749362b",
     "enterprise sales engineer sled | datadog": "63e47d64f2dd5b98e81670f5",
-    "software engineer platform access l3 | twilio": "9b7c6a51a64c491c33b1d99b"
+    "software engineer platform access l3 | twilio": "9b7c6a51a64c491c33b1d99b",
+    "multicloud engineer h f | dxc cdg": "5afdb62e0a525ccf4788a059",
+    "expert cloud gcp aws h f | dxc cdg": "5d4099bfae3b68879b345d50",
+    "security network technical lead h f | dxc cdg": "7193887fb2ef97e871c20b61",
+    "senior director security engineering psirt | cloudflare": "be30e0efe334c2f93651430e",
+    "solutions architect | gitlab": "eb0c4df04cf66ac820d32d47",
+    "senior sales engineer socal | datadog": "b7a0845e7d764cbb4f063b36",
+    "enterprise sales engineer northcentral | datadog": "7d8805a1a8d00366ff5a3ffc",
+    "channel sales executive aws | stripe": "9641810838aca1460e1fdccc",
+    "network engineer | stripe": "278760a6a424e55d0ce72d18",
+    "senior technical program manager security | asana": "05c09e465abfd13d239784db"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-12-02T14:35:13",
+      "last_run": "2026-12-03T16:49:01",
       "last_error": "",
       "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-02T14:35:46",
-      "last_run": "2026-12-02T14:35:46",
+      "last_ok_at": "2026-12-03T16:49:40",
+      "last_run": "2026-12-03T16:49:40",
       "last_error": "",
-      "last_ok_count": 41
+      "last_ok_count": 42
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-02T14:37:23",
+      "last_run": "2026-12-03T16:51:18",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-12-02T14:39:00",
+      "last_run": "2026-12-03T16:52:55",
       "last_error": "",
       "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-02T14:39:00",
+      "last_run": "2026-12-03T16:52:55",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-02T14:39:52",
-      "last_run": "2026-12-02T14:39:52",
+      "last_ok_at": "2026-12-03T16:53:47",
+      "last_run": "2026-12-03T16:53:47",
       "last_error": "",
-      "last_ok_count": 1147
+      "last_ok_count": 1154
     }
   },
   "digest": {
@@ -2766,6 +2842,98 @@
         "reasons": [
           "description: infrastructure as code"
         ]
+      },
+      {
+        "title": "Security / Network Technical Lead H/F",
+        "company": "DXC - CDG",
+        "url": "https://www.rekrute.com/offre-emploi-security-network-technical-lead-hf-recrutement-dxc---cdg-rabat-189267.html",
+        "date": "03/12/2026",
+        "location": "Rabat (Maroc)",
+        "description": "DXC Technology recherche un Security / Network Technical Lead H/F dynamique à Rabat pour piloter des infrastructures critiques et garantir la cybersécurité des réseaux. Le poste exige la conception d'architectures réseaux complexes, la supervision des équipements de sécurité et une expertise technique avancée. Un diplôme BAC+5 en informatique/télécom et 5 à 20 ans d'expérience en gestion de projets techniques sont requis.",
+        "source": "Rekrute",
+        "offer_id": "189267",
+        "id": "7193887fb2ef97e871c20b61",
+        "score": 65,
+        "reasons": [
+          "security",
+          "description: security"
+        ]
+      },
+      {
+        "title": "Solutions Architect",
+        "company": "GitLab",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002",
+        "date": "2026-12-02",
+        "location": "Remote",
+        "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><p><strong>Intermediate Solutions Architect</strong><br>Reports to Manager or Senior Manager</p> <p><strong>The role</strong><br>Trusted technical advisor and directly responsible individual (DRI) for assigned consumption-led opportunities.</p> <p><strong>What you’ll do</strong><br>- Own the technical motion from discovery through POV for usage-based products.<br>- Build an initial consumption hypothesis and define measurable adoption outcomes.<br>- Partner with the AE on commercial discovery, procurement and budget conversations.<br>- Own solution design, usage-led discovery, POV evidence and adoption hypotheses for standard opportunities.<br>- Guide technical next steps toward deployment and production adoption.<br>- Adapt your technical communication from practitioners to business stakeholders.<br>- Independently connect multiple technical domains to solution design, POV success criteria and adoption plans.</p> <p><strong>What you’ll bring</strong><br>- Consumption experience: Independently owning a straightforward consumption-led technical motion with the AE, from usage-led discovery and technical POV through an adoption hypothesis and clear next steps toward production.<br>- Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of both cloud and on-premises or self-managed environments, including installation, configuration, upgrades and integration with existing enterprise tooling.<br>- Working knowledge of usage-based, cloud, AI or pla",
+        "salary": "",
+        "source": "ATS·Greenhouse·gitlab",
+        "id": "eb0c4df04cf66ac820d32d47",
+        "score": 50,
+        "reasons": [
+          "description: devsecops"
+        ]
+      },
+      {
+        "title": "Senior Sales Engineer - SoCal",
+        "company": "Datadog",
+        "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709",
+        "date": "2026-12-03",
+        "location": "California, USA, Remote",
+        "description": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.</p> <p>This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes&nbsp;</li> <li>Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives&nbsp;</li> <li>Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle&nbsp;</li> <li>Contribute to product direction through active participation in structured product and engineering field feedback sessions, bringing field insights and customer patterns to PM and engineering teams</li> <li>Drive operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Identify and proactively resolve technical and organizational blockers by collaborating across Product, Support, and GTM teams before customers are impacted</li> <li>Contribute to team enablement by mentoring peers, sharing best practices, and creating reusable assets that scale knowledge across the region</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at influencing and adapting communication across technical, business, and executive audiences&nbsp;</li> <li>Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain tech",
+        "salary": "",
+        "source": "ATS·Greenhouse·datadog",
+        "id": "b7a0845e7d764cbb4f063b36",
+        "score": 50,
+        "reasons": [
+          "description: azure"
+        ]
+      },
+      {
+        "title": "Enterprise Sales Engineer - NorthCentral",
+        "company": "Datadog",
+        "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
+        "date": "2026-12-02",
+        "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote",
+        "description": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.</p> <p>This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes&nbsp;</li> <li>Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives&nbsp;</li> <li>Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle&nbsp;</li> <li>Contribute to product direction through active participation in structured product and engineering field feedback sessions, bringing field insights and customer patterns to PM and engineering teams</li> <li>Drive operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Identify and proactively resolve technical and organizational blockers by collaborating across Product, Support, and GTM teams before customers are impacted</li> <li>Contribute to team enablement by mentoring peers, sharing best practices, and creating reusable assets that scale knowledge across the region</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at influencing and adapting communication across technical, business, and executive audiences&nbsp;</li> <li>Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain tech",
+        "salary": "",
+        "source": "ATS·Greenhouse·datadog",
+        "id": "7d8805a1a8d00366ff5a3ffc",
+        "score": 50,
+        "reasons": [
+          "description: azure"
+        ]
+      },
+      {
+        "title": "Channel Sales Executive, AWS",
+        "company": "Stripe",
+        "url": "https://stripe.com/jobs/search?gh_jid=8387826",
+        "date": "2026-12-02",
+        "location": "San Francisco, Seattle, New York City, Chicago",
+        "description": "<h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Global Alliances and Channels team drives growth by building and scaling go-to-market partnerships with leading cloud, technology, and services companies. Our mission is to give users access to a strong ecosystem of technology and industry expertise. We also help Stripe and our partners build durable, mutually beneficial businesses.</p> <p>The Channel Sales team turns partnerships into field results. We connect Stripe sellers with partner sellers, build repeatable sales motions, and help joint customers adopt Stripe. Our work with Amazon Web Services (AWS) brings Stripe’s financial infrastructure together with AWS’s cloud platform and field organization.</p> <h2 id=\"what-youll-do\">What you’ll do</h2> <p>As a Channel Sales Executive focused on AWS, you’ll drive hands-on co-selling with AWS and Stripe sales teams, primarily supporting enterprise customers in the Americas. You’ll align account teams, support joint pursuits, and build repeatable sales plays that create qualified pipeline and move opportunities toward close. You’ll help AWS sellers understand the value Stripe brings to customers and how to identify partner-sourced and co-sell opportunities.</p> <p>You’ll work closely with Stripe’s Partner Development Manager for AWS, who owns the overall partnership strategy and executive relationship, while you own execution across an assigned region and account portfolio. You’ll work with sales leaders, account executives, solutions architects, marketing, and product teams to deliver campaigns and seller enablement. Success will be measured by qualified pipeline creation, opportunity progression, campaign conversion, seller adoption, and contribution to joint revenue goals. This individual contributor role includes travel to meet with partners, sellers, customers, and prospects.</p> <h3 id=\"responsibilities\">Responsibilities</h3> <ul> <li>Own field execution for an assigned portfolio of enterprise accounts in the Americas, including account-team mapping, opportunity prioritization, seller introductions, and joint account planning</li> <li>Drive co-selling with sales leaders, account executives, and solutions architects by bringing AWS into opportunities at the right moments and aligning teams on roles, handoffs, and outcomes</li> <li>Run a repeatable co-sell cadence, including pipeline reviews, opportunity qualification, action tra",
+        "salary": "",
+        "source": "ATS·Greenhouse·stripe",
+        "id": "9641810838aca1460e1fdccc",
+        "score": 70,
+        "reasons": [
+          "aws",
+          "description: cloud + aws"
+        ]
+      },
+      {
+        "title": "Network Engineer",
+        "company": "Stripe",
+        "url": "https://stripe.com/jobs/search?gh_jid=8407673",
+        "date": "2026-12-02",
+        "location": "San Francisco",
+        "description": "<div> <div> <h1 id=\"corporate-network-engineer\">Corporate Network Engineer</h1> <h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Corporate Network Engineering team designs, builds, and operates the networks that fellow Stripes around the world rely on. Our work spans Stripe’s global corporate offices, support centers, partner networks, and points of presence (PoPs), providing the foundational infrastructure that helps Stripes stay productive.</p> <h2 id=\"what-youll-do\">What you’ll do</h2> <p>As a Corporate Network Engineer, you’ll build and operate the infrastructure that helps us build Stripe. You’ll support our global network, develop automation tools, and collaborate across teams to deliver solutions that support Stripe’s growth and mission of increasing the GDP of the internet.</p> <h3 id=\"responsibilities\">Responsibilities</h3> <ul> <li>Design, build, and operate networks for Stripe’s global corporate offices, support centers, partners, and PoPs.</li> <li>Help design, build, and deploy automated provisioning, remediation, and telemetry tools.</li> <li>Work closely with Security, Engineering, IT, Operations, and Support teams to develop and implement solutions that support our rapid growth.</li> <li>Provide network support through a rotating on-call schedule covering 24 hours a day, 365 days a year.</li> </ul> <h2 id=\"who-you-are\">Who you are</h2> <p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p> <h3 id=\"minimum-requirements\">Minimum requirements</h3> <ul> <li>Expertise in routing with BGP, Layer 2 protocols and technologies, and network security best practices. Experience configuring and troubleshooting routers, switches, and firewalls.</li> <li>Experience designing and troubleshooting controller-based and cloud-managed wireless networks.</li> <li>Experience building enterprise networks end to end, from cabling standards and equipment installation to circuit procurement and vendor management, while adapting to shifting timelines.</li> <li>Track record of building internal tools and automation at scale with Python or similar scripting languages and frameworks. Familiarity with Git, infrastructure as code, and CI/CD.</li> <li>Comfort with Linux/Unix and experience tracing packets from client to server an",
+        "salary": "",
+        "source": "ATS·Greenhouse·stripe",
+        "id": "278760a6a424e55d0ce72d18",
+        "score": 70,
+        "reasons": [
+          "description: security engineer + infrastructure as code"
+        ]
       }
     ],
     "last_sent_date": "2026-11-28"
@@ -2854,26 +3022,37 @@
       "657e95c384c7c6428c40f1b4",
       "95c7fc98ba5113e88749362b",
       "63e47d64f2dd5b98e81670f5",
-      "9b7c6a51a64c491c33b1d99b"
+      "9b7c6a51a64c491c33b1d99b",
+      "5afdb62e0a525ccf4788a059",
+      "5d4099bfae3b68879b345d50",
+      "7193887fb2ef97e871c20b61",
+      "be30e0efe334c2f93651430e",
+      "eb0c4df04cf66ac820d32d47",
+      "b7a0845e7d764cbb4f063b36",
+      "7d8805a1a8d00366ff5a3ffc",
+      "9641810838aca1460e1fdccc",
+      "278760a6a424e55d0ce72d18",
+      "b6c90a40d3a7263e592bc903",
+      "05c09e465abfd13d239784db"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
       "ALTEN Maroc": 10,
       "Bouygues Construction IT": 1,
       "AFD.Tech": 1,
-      "DXC - CDG": 3,
+      "DXC - CDG": 6,
       "Sofrecom Maroc": 2,
       "Akkodis Maroc": 1,
       "GSM AL MAGHRIB": 3,
-      "Cloudflare": 15,
-      "GitLab": 2,
-      "Datadog": 4,
+      "Cloudflare": 16,
+      "GitLab": 3,
+      "Datadog": 6,
       "Okta": 2,
       "Proton": 3,
       "MongoDB": 4,
       "Twilio": 3,
-      "Stripe": 2,
-      "Asana": 2,
+      "Stripe": 4,
+      "Asana": 4,
       "Figma": 1,
       "Discord": 5,
       "Duolingo": 1,
@@ -2884,49 +3063,49 @@
       "Groupe Label'Vie - Carrefour": 1
     },
     "skills": {
-      "aws": 16,
-      "azure": 20,
-      "cloud": 55,
+      "aws": 21,
+      "azure": 23,
+      "cloud": 63,
       "azure ad": 1,
       "entra id": 1,
-      "cloud engineer": 5,
-      "gcp": 13,
+      "cloud engineer": 6,
+      "gcp": 17,
       "azure devops": 3,
-      "ci/cd": 16,
+      "ci/cd": 18,
       "devops": 16,
       "cloud security": 5,
       "iam": 8,
-      "security": 46,
+      "security": 54,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
-      "kubernetes": 13,
-      "infrastructure as code": 8,
+      "kubernetes": 15,
+      "infrastructure as code": 9,
       "terraform": 10,
       "sre": 6,
       "gitlab ci": 2,
       "sase": 14,
       "platform engineer": 4,
-      "devsecops": 2,
+      "devsecops": 3,
       "site reliability": 5,
       "devops engineer": 3,
       "cloud architect": 1,
       "cloud security engineer": 1,
-      "security engineer": 10,
+      "security engineer": 14,
       "identity and access management": 3,
       "docker": 1
     },
     "sources": {
-      "Rekrute": 26,
-      "ATS·Greenhouse·cloudflare": 15,
-      "ATS·Greenhouse·gitlab": 2,
-      "ATS·Greenhouse·datadog": 4,
+      "Rekrute": 29,
+      "ATS·Greenhouse·cloudflare": 16,
+      "ATS·Greenhouse·gitlab": 3,
+      "ATS·Greenhouse·datadog": 6,
       "ATS·Greenhouse·okta": 2,
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 4,
       "ATS·Greenhouse·twilio": 3,
-      "ATS·Greenhouse·stripe": 2,
-      "ATS·Greenhouse·asana": 2,
+      "ATS·Greenhouse·stripe": 4,
+      "ATS·Greenhouse·asana": 4,
       "ATS·Greenhouse·figma": 1,
       "ATS·Greenhouse·discord": 5,
       "ATS·Greenhouse·duolingo": 1,
@@ -2935,7 +3114,7 @@
       "Dreamjob": 7
     },
     "salaries": [],
-    "total": 82,
+    "total": 93,
     "prev": {
       "week": "2026-W48",
       "companies": {
@@ -3030,7 +3209,7 @@
     "cloudflare": {
       "domain": "cloudflare.com",
       "emails": [],
-      "updated_at": "2026-11-25T19:12:57"
+      "updated_at": "2026-12-03T16:54:09"
     },
     "datadog": {
       "domain": "datadoghq.com",
@@ -3102,7 +3281,7 @@
     "asana": {
       "domain": "asana.com",
       "emails": [],
-      "updated_at": "2026-11-05T17:47:14"
+      "updated_at": "2026-12-03T16:54:20"
     },
     "afd.tech": {
       "domain": "",
