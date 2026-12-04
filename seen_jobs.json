@@ -2387,6 +2387,18 @@
       "score": 85,
       "seen_at": "2026-12-03T16:53:52",
       "key": "senior technical program manager security | asana"
+    },
+    "1a6136d6d5a6bcf60996fe01": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-04T09:06:50",
+      "key": "consultant manager sap fi co s 4hana public cloud | bearingpoint"
+    },
+    "d7340c85d93ce1d38f7a9358": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 100,
+      "seen_at": "2026-12-04T09:06:51",
+      "key": "director product design cloud security | datadog"
     }
   },
   "keys": {
@@ -2704,50 +2716,52 @@
     "enterprise sales engineer northcentral | datadog": "7d8805a1a8d00366ff5a3ffc",
     "channel sales executive aws | stripe": "9641810838aca1460e1fdccc",
     "network engineer | stripe": "278760a6a424e55d0ce72d18",
-    "senior technical program manager security | asana": "05c09e465abfd13d239784db"
+    "senior technical program manager security | asana": "05c09e465abfd13d239784db",
+    "consultant manager sap fi co s 4hana public cloud | bearingpoint": "1a6136d6d5a6bcf60996fe01",
+    "director product design cloud security | datadog": "d7340c85d93ce1d38f7a9358"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-12-03T16:49:01",
+      "last_run": "2026-12-04T09:02:01",
       "last_error": "",
       "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-03T16:49:40",
-      "last_run": "2026-12-03T16:49:40",
+      "last_ok_at": "2026-12-04T09:02:43",
+      "last_run": "2026-12-04T09:02:43",
       "last_error": "",
-      "last_ok_count": 42
+      "last_ok_count": 43
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-03T16:51:18",
+      "last_run": "2026-12-04T09:04:20",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-12-03T16:52:55",
+      "last_run": "2026-12-04T09:05:57",
       "last_error": "",
       "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-03T16:52:55",
+      "last_run": "2026-12-04T09:05:57",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-03T16:53:47",
-      "last_run": "2026-12-03T16:53:47",
+      "last_ok_at": "2026-12-04T09:06:50",
+      "last_run": "2026-12-04T09:06:50",
       "last_error": "",
-      "last_ok_count": 1154
+      "last_ok_count": 1160
     }
   },
   "digest": {
@@ -2934,6 +2948,22 @@
         "reasons": [
           "description: security engineer + infrastructure as code"
         ]
+      },
+      {
+        "title": "Consultant Manager SAP FI/CO S/4HANA Public Cloud",
+        "company": "BearingPoint",
+        "url": "https://www.rekrute.com/offre-emploi-consultant-manager-sap-fico-s4hana-public-cloud-recrutement-bearingpoint-casablanca-189279.html",
+        "date": "03/12/2026",
+        "location": "Casablanca (Maroc)",
+        "description": "connaissance solide des spécificités du s/4hana public cloud .",
+        "source": "Rekrute",
+        "offer_id": "189279",
+        "id": "1a6136d6d5a6bcf60996fe01",
+        "score": 65,
+        "reasons": [
+          "cloud",
+          "description: cloud"
+        ]
       }
     ],
     "last_sent_date": "2026-11-28"
@@ -3033,7 +3063,9 @@
       "9641810838aca1460e1fdccc",
       "278760a6a424e55d0ce72d18",
       "b6c90a40d3a7263e592bc903",
-      "05c09e465abfd13d239784db"
+      "05c09e465abfd13d239784db",
+      "1a6136d6d5a6bcf60996fe01",
+      "d7340c85d93ce1d38f7a9358"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
@@ -3046,7 +3078,7 @@
       "GSM AL MAGHRIB": 3,
       "Cloudflare": 16,
       "GitLab": 3,
-      "Datadog": 6,
+      "Datadog": 7,
       "Okta": 2,
       "Proton": 3,
       "MongoDB": 4,
@@ -3060,12 +3092,13 @@
       "veepee": 3,
       "Inconnu": 7,
       "Hyundai (Global Engines)": 1,
-      "Groupe Label'Vie - Carrefour": 1
+      "Groupe Label'Vie - Carrefour": 1,
+      "BearingPoint": 1
     },
     "skills": {
       "aws": 21,
       "azure": 23,
-      "cloud": 63,
+      "cloud": 65,
       "azure ad": 1,
       "entra id": 1,
       "cloud engineer": 6,
@@ -3073,9 +3106,9 @@
       "azure devops": 3,
       "ci/cd": 18,
       "devops": 16,
-      "cloud security": 5,
+      "cloud security": 6,
       "iam": 8,
-      "security": 54,
+      "security": 55,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
@@ -3096,10 +3129,10 @@
       "docker": 1
     },
     "sources": {
-      "Rekrute": 29,
+      "Rekrute": 30,
       "ATS·Greenhouse·cloudflare": 16,
       "ATS·Greenhouse·gitlab": 3,
-      "ATS·Greenhouse·datadog": 6,
+      "ATS·Greenhouse·datadog": 7,
       "ATS·Greenhouse·okta": 2,
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 4,
@@ -3114,7 +3147,7 @@
       "Dreamjob": 7
     },
     "salaries": [],
-    "total": 93,
+    "total": 95,
     "prev": {
       "week": "2026-W48",
       "companies": {
@@ -3214,7 +3247,7 @@
     "datadog": {
       "domain": "datadoghq.com",
       "emails": [],
-      "updated_at": "2026-11-23T21:43:00"
+      "updated_at": "2026-12-04T09:07:14"
     },
     "alten maroc": {
       "domain": "alten.net",
