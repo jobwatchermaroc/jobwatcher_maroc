@@ -2737,264 +2737,49 @@
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-12-05T16:37:03",
+      "last_run": "2026-12-05T22:48:40",
       "last_error": "",
       "last_ok_count": 30
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-05T16:37:45",
-      "last_run": "2026-12-05T16:37:45",
+      "last_ok_at": "2026-12-05T22:49:23",
+      "last_run": "2026-12-05T22:49:23",
       "last_error": "",
       "last_ok_count": 44
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-05T16:39:22",
+      "last_run": "2026-12-05T22:51:01",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-12-05T16:40:59",
+      "last_run": "2026-12-05T22:52:38",
       "last_error": "",
       "last_ok_count": 108
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-05T16:40:59",
+      "last_run": "2026-12-05T22:52:38",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-05T16:41:46",
-      "last_run": "2026-12-05T16:41:46",
+      "last_ok_at": "2026-12-05T22:53:29",
+      "last_run": "2026-12-05T22:53:29",
       "last_error": "",
       "last_ok_count": 1161
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Dévelppeur/Intégrateur Dynatrace",
-        "company": "DXC - CDG",
-        "url": "https://www.rekrute.com/offre-emploi-develppeurintegrateur-dynatrace-recrutement-dxc---cdg-rabat-189125.html",
-        "date": "30/11/2026",
-        "location": "Rabat (Maroc)",
-        "description": "profile : - bac+3/5 en développement logiciel, informatique ou domaine connexe - une expérience professionnelle de 2 à 5 ans, dont au moins 1 à 2 ans sur dynatrace. - une expérience dans des environnements devops/cloud est un plus. - bonne maîtrise de java, python, ou node.js (utilisés dans les scripts ou les intégrations dynatrace). - expérience avec les api rest dynatrace pour extraire et manipuler les données. - familiarité avec aws, azure , gcp et des environnements kubernetes/docker.",
-        "source": "Rekrute",
-        "offer_id": "189125",
-        "id": "e9c26f1f1089e239dd3f1995",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "It Security Specialist",
-        "company": "Hyundai (Global Engines)",
-        "url": "https://www.rekrute.com/offre-emploi-it-security-specialist-recrutement-hyundai-global-engines-casablanca-189117.html",
-        "date": "30/11/2026",
-        "location": "Casablanca (Maroc)",
-        "description": "une rigueur opérationnelle, une grande capacité d'analyse et un sens aigu de la communication sont essentiels. la détention de certifications type fortinet fcp, comptia security +, ccna ou des certifications microsoft security sera très appréciée. si ce défi correspond à votre expertise, n'attendez plus pour envoyer votre cv au recruteur en cliquant sur le bouton situé en bas de page.",
-        "source": "Rekrute",
-        "offer_id": "189117",
-        "id": "9bec1adb81f022e8adcb6a9a",
-        "score": 65,
-        "reasons": [
-          "security",
-          "description: security"
-        ]
-      },
-      {
-        "title": "Développeur Full Stack (H/F)",
-        "company": "Groupe Label'Vie - Carrefour",
-        "url": "https://www.rekrute.com/offre-emploi-developpeur-full-stack-hf-recrutement-groupe-labelvie---carrefour-casablanca-189182.html",
-        "date": "01/12/2026",
-        "location": "Casablanca (Maroc)",
-        "description": "connaissance de l'environnement cloud azure et des pratiques ci/cd.",
-        "source": "Rekrute",
-        "offer_id": "189182",
-        "id": "0f256892d0b7ec43692f2f27",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Director, Identity & Access Management Engineering",
-        "company": "MongoDB",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8394208",
-        "date": "2026-12-01",
-        "location": "Dublin",
-        "description": "<p>At MongoDB, we make data accessible and seamless for businesses of every size, from startups to global enterprises, wherever their data lives. Every week, thousands of developers start building with MongoDB, using our flexible document model and distributed architecture to ship faster and run better. Our Platform Identity team is responsible for the “front gate” of Atlas, including authentication, authorization, identity management, and identity threat detection for all Atlas customers.&nbsp;&nbsp;</p> <p>We are looking to speak to candidates who are based in Dublin for our hybrid working model.</p> <h3>About the role</h3> <p>Software is no longer used only by people. Non-human identities, like workloads, services, and AI agents now act on behalf of customers with increasingly complex needs and risks to manage. Longstanding principles in Identity &amp; Access Management and threat management fields are being challenged to evolve. As our Director of Engineering - Identity &amp; Trust, you will be on the forefront of this evolution as you guide your teams to build the systems that decide who and what can access MongoDB, with security and trust at the forefront.&nbsp;</p> <p>In this highly visible role, you will partner closely with Product, Security, and executive engineering leaders across the company.</p> <h3>What you’ll do</h3> <ul> <li>Drive close partnership with Product and other stakeholders to shape how MongoDB approaches identity for workloads and AI agents across Atlas and the core database</li> <li>Hire, grow and lead engineers and engineering managers in Dublin, building an organization with a strong team culture that draws top talent</li> <li>Drive the development of leading-edge threat protection and anti-abuse services in a rapidly evolving threat landscape</li> <li>Work with executive leadership and cross-functional partners to prioritize, resolve trade-offs and communicate progress</li> <li>Hold a high bar for reliability, security and operational excellence in systems that sit on the critical path for every customer</li> </ul> <h3>What you bring</h3> <ul> <li>Five years of experience leading engineering teams</li> <li>Five years of experience in Identity and Access Management (IAM), security, fraud/threat protection, or a related field</li> <li>Eight years of professional software development experience</li> <li>Experience leading engineering teams, including managers, in identity, access management, security or large-scale distributed systems</li> <li>Comfort leading through ambiguous, new, and growing domains/problem spaces</li> <li>Strong cross-functional partnership and communication skills, from engineers to executives</li> <li>A history of hiring and developing great people</li> <li>A strong track record of delivery and execution at scale</li> </ul> <p>Curiosity, a collaborative spirit, and strong motivation for getting things done </p> <h3>Success Measures</h3> <p>Within 3 months:</p> <ul> <li>Know your team members’ str",
-        "salary": "",
-        "source": "ATS·Greenhouse·mongodb",
-        "id": "95c7fc98ba5113e88749362b",
-        "score": 60,
-        "reasons": [
-          "description: identity and access management + iam"
-        ]
-      },
-      {
-        "title": "Enterprise Sales Engineer - SLED",
-        "company": "Datadog",
-        "url": "https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903",
-        "date": "2026-12-01",
-        "location": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
-        "description": "<p>As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.</p> <p>You'll act as a trusted advisor, bridging business goals with technical solutions, and play a key role in winning new business and expanding existing accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions</li> <li>Deliver engaging product demos, technical presentations, and workshops that connect platform capabilities to customer outcomes</li> <li>Project manage technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify and cultivate technical champions within customer accounts, empowering them to advocate for Datadog adoption and drive consensus internally</li> <li>Participate actively in structured product and engineering field feedback sessions, serving as the technical voice of the customer to help shape product direction</li> <li>Maintain operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Collaborate cross-functionally with Product, Support, and GTM teams to address customer needs and resolve technical blockers</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences</li> <li>Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain technical concepts to a range of audiences</li> <li>A consultative approach to problem-solving and customer engagement</li> <li>Ability to manage multiple opportunities and priorities in a fast-paced environment</li> <li>Growth mindset by embracing change and AI tools</li> <li>Willingness to travel as needed to support customer e",
-        "salary": "",
-        "source": "ATS·Greenhouse·datadog",
-        "id": "63e47d64f2dd5b98e81670f5",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Software Engineer Platform Access L3",
-        "company": "Twilio",
-        "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
-        "date": "2026-12-01",
-        "location": "Remote - US",
-        "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><div><strong>See yourself at Twilio</strong></div> <div>Join the team as Twilio's next Software Engineer, Platform Access (L3).</div> <div>&nbsp;</div> <div><strong>About the job</strong></div> <div>Platform Access is part of Twilio's Cloud Native Foundations team. We build the identity and access platform engineers use to work in the cloud: federation, just-in-time (JIT) access, account vending and the guardrails around them, across a large multi-account, multi-cloud environment.</div> <div>&nbsp;</div> <div>You'll design, build and operate the systems behind that access, including:</div> <div>- Just-in-time access with approval workflows, built for reliability and least privilege</div> <div>- Account and subscription vending with access, guardrails and ownership built in</div> <div>- Modernizing and consolidating access controls into a single infrastructure-as-code source of truth</div> <div>- Developer access tooling that makes the secure path the easy path</div> <div>&nbsp;</div> <div><strong>Responsibilities</strong></div> <div>In this role, you'll:</div> <div>- Wear the customer's shoes: Build self-service access that's fast for engineers and least-privilege by default. Turn security and compliance requirements into platform features instead of tickets.</div> <div>- Be an owner: Own services and Terraform modules end to end, from design docs through code review, testing, deployment and observability (audit t",
-        "salary": "",
-        "source": "ATS·Greenhouse·twilio",
-        "id": "9b7c6a51a64c491c33b1d99b",
-        "score": 50,
-        "reasons": [
-          "description: infrastructure as code"
-        ]
-      },
-      {
-        "title": "Security / Network Technical Lead H/F",
-        "company": "DXC - CDG",
-        "url": "https://www.rekrute.com/offre-emploi-security-network-technical-lead-hf-recrutement-dxc---cdg-rabat-189267.html",
-        "date": "03/12/2026",
-        "location": "Rabat (Maroc)",
-        "description": "DXC Technology recherche un Security / Network Technical Lead H/F dynamique à Rabat pour piloter des infrastructures critiques et garantir la cybersécurité des réseaux. Le poste exige la conception d'architectures réseaux complexes, la supervision des équipements de sécurité et une expertise technique avancée. Un diplôme BAC+5 en informatique/télécom et 5 à 20 ans d'expérience en gestion de projets techniques sont requis.",
-        "source": "Rekrute",
-        "offer_id": "189267",
-        "id": "7193887fb2ef97e871c20b61",
-        "score": 65,
-        "reasons": [
-          "security",
-          "description: security"
-        ]
-      },
-      {
-        "title": "Solutions Architect",
-        "company": "GitLab",
-        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002",
-        "date": "2026-12-02",
-        "location": "Remote",
-        "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><p><strong>Intermediate Solutions Architect</strong><br>Reports to Manager or Senior Manager</p> <p><strong>The role</strong><br>Trusted technical advisor and directly responsible individual (DRI) for assigned consumption-led opportunities.</p> <p><strong>What you’ll do</strong><br>- Own the technical motion from discovery through POV for usage-based products.<br>- Build an initial consumption hypothesis and define measurable adoption outcomes.<br>- Partner with the AE on commercial discovery, procurement and budget conversations.<br>- Own solution design, usage-led discovery, POV evidence and adoption hypotheses for standard opportunities.<br>- Guide technical next steps toward deployment and production adoption.<br>- Adapt your technical communication from practitioners to business stakeholders.<br>- Independently connect multiple technical domains to solution design, POV success criteria and adoption plans.</p> <p><strong>What you’ll bring</strong><br>- Consumption experience: Independently owning a straightforward consumption-led technical motion with the AE, from usage-led discovery and technical POV through an adoption hypothesis and clear next steps toward production.<br>- Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of both cloud and on-premises or self-managed environments, including installation, configuration, upgrades and integration with existing enterprise tooling.<br>- Working knowledge of usage-based, cloud, AI or pla",
-        "salary": "",
-        "source": "ATS·Greenhouse·gitlab",
-        "id": "eb0c4df04cf66ac820d32d47",
-        "score": 50,
-        "reasons": [
-          "description: devsecops"
-        ]
-      },
-      {
-        "title": "Senior Sales Engineer - SoCal",
-        "company": "Datadog",
-        "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709",
-        "date": "2026-12-03",
-        "location": "California, USA, Remote",
-        "description": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.</p> <p>This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes&nbsp;</li> <li>Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives&nbsp;</li> <li>Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle&nbsp;</li> <li>Contribute to product direction through active participation in structured product and engineering field feedback sessions, bringing field insights and customer patterns to PM and engineering teams</li> <li>Drive operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Identify and proactively resolve technical and organizational blockers by collaborating across Product, Support, and GTM teams before customers are impacted</li> <li>Contribute to team enablement by mentoring peers, sharing best practices, and creating reusable assets that scale knowledge across the region</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at influencing and adapting communication across technical, business, and executive audiences&nbsp;</li> <li>Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain tech",
-        "salary": "",
-        "source": "ATS·Greenhouse·datadog",
-        "id": "b7a0845e7d764cbb4f063b36",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Enterprise Sales Engineer - NorthCentral",
-        "company": "Datadog",
-        "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
-        "date": "2026-12-02",
-        "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote",
-        "description": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.</p> <p>This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts.</p> <p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Own the sales process in partnership with Account Executives by leading and shaping the technical strategy across opportunities from PG to Closed Won</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes&nbsp;</li> <li>Deliver engaging product demos, technical presentations, and solution workshops that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives&nbsp;</li> <li>Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle&nbsp;</li> <li>Contribute to product direction through active participation in structured product and engineering field feedback sessions, bringing field insights and customer patterns to PM and engineering teams</li> <li>Drive operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Identify and proactively resolve technical and organizational blockers by collaborating across Product, Support, and GTM teams before customers are impacted</li> <li>Contribute to team enablement by mentoring peers, sharing best practices, and creating reusable assets that scale knowledge across the region</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at influencing and adapting communication across technical, business, and executive audiences&nbsp;</li> <li>Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain tech",
-        "salary": "",
-        "source": "ATS·Greenhouse·datadog",
-        "id": "7d8805a1a8d00366ff5a3ffc",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Channel Sales Executive, AWS",
-        "company": "Stripe",
-        "url": "https://stripe.com/jobs/search?gh_jid=8387826",
-        "date": "2026-12-02",
-        "location": "San Francisco, Seattle, New York City, Chicago",
-        "description": "<h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Global Alliances and Channels team drives growth by building and scaling go-to-market partnerships with leading cloud, technology, and services companies. Our mission is to give users access to a strong ecosystem of technology and industry expertise. We also help Stripe and our partners build durable, mutually beneficial businesses.</p> <p>The Channel Sales team turns partnerships into field results. We connect Stripe sellers with partner sellers, build repeatable sales motions, and help joint customers adopt Stripe. Our work with Amazon Web Services (AWS) brings Stripe’s financial infrastructure together with AWS’s cloud platform and field organization.</p> <h2 id=\"what-youll-do\">What you’ll do</h2> <p>As a Channel Sales Executive focused on AWS, you’ll drive hands-on co-selling with AWS and Stripe sales teams, primarily supporting enterprise customers in the Americas. You’ll align account teams, support joint pursuits, and build repeatable sales plays that create qualified pipeline and move opportunities toward close. You’ll help AWS sellers understand the value Stripe brings to customers and how to identify partner-sourced and co-sell opportunities.</p> <p>You’ll work closely with Stripe’s Partner Development Manager for AWS, who owns the overall partnership strategy and executive relationship, while you own execution across an assigned region and account portfolio. You’ll work with sales leaders, account executives, solutions architects, marketing, and product teams to deliver campaigns and seller enablement. Success will be measured by qualified pipeline creation, opportunity progression, campaign conversion, seller adoption, and contribution to joint revenue goals. This individual contributor role includes travel to meet with partners, sellers, customers, and prospects.</p> <h3 id=\"responsibilities\">Responsibilities</h3> <ul> <li>Own field execution for an assigned portfolio of enterprise accounts in the Americas, including account-team mapping, opportunity prioritization, seller introductions, and joint account planning</li> <li>Drive co-selling with sales leaders, account executives, and solutions architects by bringing AWS into opportunities at the right moments and aligning teams on roles, handoffs, and outcomes</li> <li>Run a repeatable co-sell cadence, including pipeline reviews, opportunity qualification, action tra",
-        "salary": "",
-        "source": "ATS·Greenhouse·stripe",
-        "id": "9641810838aca1460e1fdccc",
-        "score": 70,
-        "reasons": [
-          "aws",
-          "description: cloud + aws"
-        ]
-      },
-      {
-        "title": "Network Engineer",
-        "company": "Stripe",
-        "url": "https://stripe.com/jobs/search?gh_jid=8407673",
-        "date": "2026-12-02",
-        "location": "San Francisco",
-        "description": "<div> <div> <h1 id=\"corporate-network-engineer\">Corporate Network Engineer</h1> <h2 id=\"who-we-are\">Who we are</h2> <h3 id=\"about-stripe\">About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3 id=\"about-the-team\">About the team</h3> <p>The Corporate Network Engineering team designs, builds, and operates the networks that fellow Stripes around the world rely on. Our work spans Stripe’s global corporate offices, support centers, partner networks, and points of presence (PoPs), providing the foundational infrastructure that helps Stripes stay productive.</p> <h2 id=\"what-youll-do\">What you’ll do</h2> <p>As a Corporate Network Engineer, you’ll build and operate the infrastructure that helps us build Stripe. You’ll support our global network, develop automation tools, and collaborate across teams to deliver solutions that support Stripe’s growth and mission of increasing the GDP of the internet.</p> <h3 id=\"responsibilities\">Responsibilities</h3> <ul> <li>Design, build, and operate networks for Stripe’s global corporate offices, support centers, partners, and PoPs.</li> <li>Help design, build, and deploy automated provisioning, remediation, and telemetry tools.</li> <li>Work closely with Security, Engineering, IT, Operations, and Support teams to develop and implement solutions that support our rapid growth.</li> <li>Provide network support through a rotating on-call schedule covering 24 hours a day, 365 days a year.</li> </ul> <h2 id=\"who-you-are\">Who you are</h2> <p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p> <h3 id=\"minimum-requirements\">Minimum requirements</h3> <ul> <li>Expertise in routing with BGP, Layer 2 protocols and technologies, and network security best practices. Experience configuring and troubleshooting routers, switches, and firewalls.</li> <li>Experience designing and troubleshooting controller-based and cloud-managed wireless networks.</li> <li>Experience building enterprise networks end to end, from cabling standards and equipment installation to circuit procurement and vendor management, while adapting to shifting timelines.</li> <li>Track record of building internal tools and automation at scale with Python or similar scripting languages and frameworks. Familiarity with Git, infrastructure as code, and CI/CD.</li> <li>Comfort with Linux/Unix and experience tracing packets from client to server an",
-        "salary": "",
-        "source": "ATS·Greenhouse·stripe",
-        "id": "278760a6a424e55d0ce72d18",
-        "score": 70,
-        "reasons": [
-          "description: security engineer + infrastructure as code"
-        ]
-      },
-      {
-        "title": "Consultant Manager SAP FI/CO S/4HANA Public Cloud",
-        "company": "BearingPoint",
-        "url": "https://www.rekrute.com/offre-emploi-consultant-manager-sap-fico-s4hana-public-cloud-recrutement-bearingpoint-casablanca-189279.html",
-        "date": "03/12/2026",
-        "location": "Casablanca (Maroc)",
-        "description": "connaissance solide des spécificités du s/4hana public cloud .",
-        "source": "Rekrute",
-        "offer_id": "189279",
-        "id": "1a6136d6d5a6bcf60996fe01",
-        "score": 65,
-        "reasons": [
-          "cloud",
-          "description: cloud"
-        ]
-      },
-      {
-        "title": "Senior Sales Engineer - Key Accounts",
-        "company": "Datadog",
-        "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
-        "date": "2026-12-04",
-        "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
-        "description": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.</p> <p>This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts.</p> <p><strong>What You’ll Do:</strong></p> <ul> <li>Work with your AE to generate pipeline. Includes validating spokes, aligning messages to target personas, working the customer's technical organisation through your own network and meeting customers where they are: conferences, meetups or on-site</li> <li>Lead customer discovery to uncover technical challenges, business goals, and success criteria, then translate those needs into tailored Datadog solutions and measurable business outcomes&nbsp;</li> <li>Deliver engaging product demos, technical presentations, solution workshops, etc. that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives and in circumstances where the demo is the whole impression.&nbsp;</li> <li>Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process</li> <li>Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle&nbsp;</li> <li>Contribute to product direction through active participation in structured product and engineering field feedback sessions, bringing field insights and prospect input to PM and engineering teams</li> <li>Drive operational excellence by ensuring activity, deal progress, and customer interactions are accurately documented and up to date in related systems&nbsp;</li> <li>Contribute to team enablement by mentoring peers, sharing best practices, and creating reusable assets that scale knowledge across the region</li> </ul> <p><strong>Who You Are:&nbsp;</strong></p> <ul> <li>7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment</li> <li>Skilled at influencing and adapting communication across technical, business, and executive audiences&nbsp;</li> <li>Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability</li> <li>Strong communication skills, with the ability to explain technical concepts to a range of audiences</li> <li>Resilient in the face of sustained non-response. Early in a Key Account, calls go unanswered and emails go nowhere for a long time. You need to be someone who finds the grind interesting rather than demoralising, and who can ",
-        "salary": "",
-        "source": "ATS·Greenhouse·datadog",
-        "id": "c4e31faf0ee2694596f2d512",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-11-28"
+    "buffer": [],
+    "last_sent_date": "2026-12-05"
   },
   "market": {
     "week": "2026-W49",
