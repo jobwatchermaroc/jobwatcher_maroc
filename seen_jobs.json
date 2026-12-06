@@ -2417,6 +2417,18 @@
       "score": 75,
       "seen_at": "2026-12-06T03:36:59",
       "key": "ingenieur devops f h | sofrecom maroc"
+    },
+    "900cfacd200f7368ed296e29": {
+      "source": "Dreamjob API",
+      "score": 100,
+      "seen_at": "2026-12-06T20:52:47",
+      "key": "myunisoft embauche un ingenieur devops senior en cdi a rabat pour son infrastructure cloud"
+    },
+    "e7832135a0c44d42900c38d1": {
+      "source": "Dreamjob",
+      "score": 75,
+      "seen_at": "2026-12-06T20:52:48",
+      "key": "dxc technology renforce ses equipes cloud et securite avec 6 profils it seniors"
     }
   },
   "keys": {
@@ -2737,72 +2749,57 @@
     "senior technical program manager security | asana": "05c09e465abfd13d239784db",
     "consultant manager sap fi co s 4hana public cloud | bearingpoint": "1a6136d6d5a6bcf60996fe01",
     "director product design cloud security | datadog": "d7340c85d93ce1d38f7a9358",
-    "technical program manager security | stripe": "513c0c6ff4fb7164f5c11e69"
+    "technical program manager security | stripe": "513c0c6ff4fb7164f5c11e69",
+    "myunisoft embauche un ingenieur devops senior en cdi a rabat pour son infrastructure cloud": "900cfacd200f7368ed296e29",
+    "dxc technology renforce ses equipes cloud et securite avec 6 profils it seniors": "e7832135a0c44d42900c38d1"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T12:00:48",
-      "last_run": "2026-12-06T12:28:47",
+      "last_ok_at": "2026-12-06T20:48:46",
+      "last_run": "2026-12-06T20:48:46",
       "last_error": "",
-      "last_ok_count": 30
+      "last_ok_count": 32
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-06T12:29:32",
-      "last_run": "2026-12-06T12:29:32",
+      "last_ok_at": "2026-12-06T20:49:22",
+      "last_run": "2026-12-06T20:49:22",
       "last_error": "",
       "last_ok_count": 44
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-06T12:31:09",
+      "last_run": "2026-12-06T20:50:59",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
-      "last_ok_at": "2026-11-30T12:04:26",
-      "last_run": "2026-12-06T12:32:46",
+      "last_ok_at": "2026-12-06T20:51:57",
+      "last_run": "2026-12-06T20:51:57",
       "last_error": "",
-      "last_ok_count": 108
+      "last_ok_count": 113
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-06T12:32:46",
+      "last_run": "2026-12-06T20:51:57",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-06T12:33:38",
-      "last_run": "2026-12-06T12:33:38",
+      "last_ok_at": "2026-12-06T20:52:47",
+      "last_run": "2026-12-06T20:52:47",
       "last_error": "",
       "last_ok_count": 1161
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Ingénieur DevOps (F/H)",
-        "company": "Sofrecom Maroc",
-        "url": "https://www.rekrute.com/offre-emploi-ingenieur-devops-fh-recrutement-sofrecom-maroc-rabat-188758.html",
-        "date": "23/11/2026",
-        "location": "Rabat (Maroc)",
-        "description": "sysadmin (linux) et devops(ci cd, kubernetes )",
-        "source": "Rekrute",
-        "offer_id": "188758",
-        "id": "66a76c695ccbd9f79a69e119",
-        "score": 75,
-        "reasons": [
-          "devops",
-          "description: devops + kubernetes + ci/cd"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-05"
+    "buffer": [],
+    "last_sent_date": "2026-12-06"
   },
   "market": {
     "week": "2026-W49",
@@ -2904,7 +2901,9 @@
       "d7340c85d93ce1d38f7a9358",
       "526881c1fe65d5886408cd54",
       "c4e31faf0ee2694596f2d512",
-      "513c0c6ff4fb7164f5c11e69"
+      "513c0c6ff4fb7164f5c11e69",
+      "900cfacd200f7368ed296e29",
+      "e7832135a0c44d42900c38d1"
     ],
     "companies": {
       "CGI Technologies et Solutions Maroc": 3,
@@ -2929,25 +2928,25 @@
       "Duolingo": 1,
       "swile": 2,
       "veepee": 3,
-      "Inconnu": 7,
+      "Inconnu": 9,
       "Hyundai (Global Engines)": 1,
       "Groupe Label'Vie - Carrefour": 1,
       "BearingPoint": 1
     },
     "skills": {
-      "aws": 22,
+      "aws": 23,
       "azure": 24,
-      "cloud": 66,
+      "cloud": 68,
       "azure ad": 1,
       "entra id": 1,
       "cloud engineer": 6,
-      "gcp": 18,
+      "gcp": 19,
       "azure devops": 3,
       "ci/cd": 19,
-      "devops": 17,
+      "devops": 18,
       "cloud security": 6,
       "iam": 8,
-      "security": 57,
+      "security": 58,
       "zero trust": 15,
       "security cloud": 1,
       "defender": 1,
@@ -2960,7 +2959,7 @@
       "platform engineer": 4,
       "devsecops": 3,
       "site reliability": 5,
-      "devops engineer": 3,
+      "devops engineer": 4,
       "cloud architect": 1,
       "cloud security engineer": 1,
       "security engineer": 15,
@@ -2983,10 +2982,11 @@
       "ATS·Greenhouse·duolingo": 1,
       "ATS·Lever·swile": 2,
       "ATS·Lever·veepee": 3,
-      "Dreamjob": 7
+      "Dreamjob": 8,
+      "Dreamjob API": 1
     },
     "salaries": [],
-    "total": 98,
+    "total": 100,
     "prev": {
       "week": "2026-W48",
       "companies": {
