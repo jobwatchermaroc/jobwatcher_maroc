@@ -2447,6 +2447,36 @@
       "score": 85,
       "seen_at": "2026-12-08T00:41:44",
       "key": "security grc analyst bbsa | stripe"
+    },
+    "126cf3c610a9393a27749150": {
+      "source": "Rekrute",
+      "score": 75,
+      "seen_at": "2026-12-08T22:28:08",
+      "key": "data engineer microsoft fabric h f | raedy"
+    },
+    "b05122b54519ccbd552764ee": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 95,
+      "seen_at": "2026-12-08T22:28:09",
+      "key": "director enterprise security sales | datadog"
+    },
+    "859e1dbac6fddf16f63f91d6": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 75,
+      "seen_at": "2026-12-08T22:28:09",
+      "key": "staff software engineer sre | datadog"
+    },
+    "43cbbf76fadd734460b36d04": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 70,
+      "seen_at": "2026-12-08T22:28:10",
+      "key": "sr site reliability engineer | okta"
+    },
+    "6fb8b21c244412f384727337": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 70,
+      "seen_at": "2026-12-08T22:28:10",
+      "key": "staff site reliability engineer | okta"
     }
   },
   "keys": {
@@ -2771,87 +2801,60 @@
     "myunisoft embauche un ingenieur devops senior en cdi a rabat pour son infrastructure cloud": "900cfacd200f7368ed296e29",
     "dxc technology renforce ses equipes cloud et securite avec 6 profils it seniors": "e7832135a0c44d42900c38d1",
     "solution architect senior | alten maroc": "e2a3c5ce428305796bc5a7a3",
-    "security grc analyst bbsa | stripe": "e4be7528ca35746e85b91627"
+    "security grc analyst bbsa | stripe": "e4be7528ca35746e85b91627",
+    "data engineer microsoft fabric h f | raedy": "126cf3c610a9393a27749150",
+    "director enterprise security sales | datadog": "b05122b54519ccbd552764ee",
+    "staff software engineer sre | datadog": "859e1dbac6fddf16f63f91d6",
+    "sr site reliability engineer | okta": "43cbbf76fadd734460b36d04",
+    "staff site reliability engineer | okta": "6fb8b21c244412f384727337"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:48:46",
-      "last_run": "2026-12-08T11:13:29",
+      "last_run": "2026-12-08T22:23:26",
       "last_error": "",
       "last_ok_count": 32
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-08T11:14:11",
-      "last_run": "2026-12-08T11:14:11",
+      "last_ok_at": "2026-12-08T22:24:00",
+      "last_run": "2026-12-08T22:24:00",
       "last_error": "",
-      "last_ok_count": 41
+      "last_ok_count": 43
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-08T11:15:49",
+      "last_run": "2026-12-08T22:25:38",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:51:57",
-      "last_run": "2026-12-08T11:17:26",
+      "last_run": "2026-12-08T22:27:15",
       "last_error": "",
       "last_ok_count": 113
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-08T11:17:26",
+      "last_run": "2026-12-08T22:27:15",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-08T11:18:14",
-      "last_run": "2026-12-08T11:18:14",
+      "last_ok_at": "2026-12-08T22:28:08",
+      "last_run": "2026-12-08T22:28:08",
       "last_error": "",
-      "last_ok_count": 1158
+      "last_ok_count": 1159
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Solution Architect Senior",
-        "company": "ALTEN Maroc",
-        "url": "https://www.rekrute.com/offre-emploi-solution-architect-senior-recrutement-alten-maroc-rabat-189349.html",
-        "date": "07/12/2026",
-        "location": "Rabat (Maroc)",
-        "description": "• cloud et conteneurs : aws, gcp ou azure , kubernetes, ci/cd.",
-        "source": "Rekrute",
-        "offer_id": "189349",
-        "id": "e2a3c5ce428305796bc5a7a3",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Security Research Analyst, WAF Managed Rules",
-        "company": "Cloudflare",
-        "url": "https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916",
-        "date": "2026-12-07",
-        "location": "Hybrid",
-        "description": "<div class=\"content-intro\"><h3>About Us</h3> <p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p> <p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><p><strong>Available Locations</strong></p> <p>United States: Austin, TX; San Francisco, CA; New York City</p> <p>United Kingdom: London</p> <p>Portugal: Lisbon</p> <h3>About the Team</h3> <p>Our team researches web application attacks and turns that research into protections in Cloudflare’s Web Application Firewall (WAF). We build and maintain managed rules that help protect millions of Internet properties from known vulnerabilities, emerging exploits, and new attack techniques.</p> <p>We work at the intersection of vulnerability research, large-scale traffic analysis, and detection engineering. Using threat intelligence and telemetry from Cloudflare’s global network, we identify exploitation patterns, develop mitigations, and measure how well they work against real traffic. We partner with Engineering, Product, and customer-facing teams to improve coverage while minimizing false positives and disruption to legitimate applications.</p> <h3>Who You Are</h3> <ul> <li>You have hands-on experience in web application security, vulnerability research, or detection engineering, including writing and improving WAF rules, exploit signatures, or comparable detection logic.</li> <li>You understand HTTP/HTTPS, how web applications and proxies process requests, and common vulnerability classes such as SQL injection, cross-site scripting, remote code execution, SSRF, and insecure deserializat",
-        "salary": "",
-        "source": "ATS·Greenhouse·cloudflare",
-        "id": "f5a87b467bfee73ab0786674",
-        "score": 60,
-        "reasons": [
-          "security",
-          "description: security"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-06"
+    "buffer": [],
+    "last_sent_date": "2026-12-08"
   },
   "market": {
     "week": "2026-W50",
@@ -2917,7 +2920,13 @@
       "e2a3c5ce428305796bc5a7a3",
       "f5a87b467bfee73ab0786674",
       "e4be7528ca35746e85b91627",
-      "0d4edb8f0d17b565f5d2d765"
+      "0d4edb8f0d17b565f5d2d765",
+      "126cf3c610a9393a27749150",
+      "b05122b54519ccbd552764ee",
+      "859e1dbac6fddf16f63f91d6",
+      "43cbbf76fadd734460b36d04",
+      "6fb8b21c244412f384727337",
+      "a1591e65c8804e60b89f7d5f"
     ],
     "companies": {
       "DXC - CDG": 6,
@@ -2930,8 +2939,8 @@
       "GSM AL MAGHRIB": 2,
       "Cloudflare": 2,
       "GitLab": 2,
-      "Datadog": 8,
-      "Okta": 2,
+      "Datadog": 10,
+      "Okta": 5,
       "Proton": 3,
       "MongoDB": 2,
       "Twilio": 2,
@@ -2940,32 +2949,33 @@
       "Figma": 1,
       "Discord": 5,
       "Duolingo": 2,
-      "veepee": 3
+      "veepee": 3,
+      "Raedy": 1
     },
     "skills": {
-      "aws": 17,
-      "azure": 16,
-      "cloud": 36,
+      "aws": 20,
+      "azure": 17,
+      "cloud": 40,
       "cloud engineer": 6,
       "gcp": 16,
-      "ci/cd": 18,
-      "devops": 14,
+      "ci/cd": 19,
+      "devops": 16,
       "docker": 1,
-      "kubernetes": 16,
+      "kubernetes": 20,
       "azure ad": 1,
       "entra id": 1,
-      "azure devops": 1,
-      "security": 35,
+      "azure devops": 2,
+      "security": 37,
       "devops engineer": 3,
       "defender": 1,
       "iam": 5,
       "infrastructure as code": 8,
-      "terraform": 8,
-      "sre": 6,
+      "terraform": 11,
+      "sre": 10,
       "security engineer": 14,
       "devsecops": 2,
-      "cloud security": 5,
-      "site reliability": 5,
+      "cloud security": 6,
+      "site reliability": 9,
       "gitlab ci": 1,
       "identity and access management": 4,
       "cloud architect": 1,
@@ -2973,11 +2983,11 @@
       "zero trust": 1
     },
     "sources": {
-      "Rekrute": 22,
+      "Rekrute": 23,
       "ATS·Greenhouse·cloudflare": 2,
       "ATS·Greenhouse·gitlab": 2,
-      "ATS·Greenhouse·datadog": 8,
-      "ATS·Greenhouse·okta": 2,
+      "ATS·Greenhouse·datadog": 10,
+      "ATS·Greenhouse·okta": 5,
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 2,
       "ATS·Greenhouse·twilio": 2,
@@ -2989,7 +2999,7 @@
       "ATS·Lever·veepee": 3
     },
     "salaries": [],
-    "total": 62,
+    "total": 68,
     "prev": {
       "week": "2026-W49",
       "companies": {
