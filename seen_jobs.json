@@ -2483,6 +2483,12 @@
       "score": 60,
       "seen_at": "2026-12-09T21:53:49",
       "key": "principal data platform engineer | okta"
+    },
+    "6b12b0445239926bb55b4c46": {
+      "source": "ATS·Greenhouse·gitlab",
+      "score": 50,
+      "seen_at": "2026-12-10T10:03:59",
+      "key": "solutions architect singapore | gitlab"
     }
   },
   "keys": {
@@ -2813,54 +2819,71 @@
     "staff software engineer sre | datadog": "859e1dbac6fddf16f63f91d6",
     "sr site reliability engineer | okta": "43cbbf76fadd734460b36d04",
     "staff site reliability engineer | okta": "6fb8b21c244412f384727337",
-    "principal data platform engineer | okta": "ffc99bb32a26e1d873952ab6"
+    "principal data platform engineer | okta": "ffc99bb32a26e1d873952ab6",
+    "solutions architect singapore | gitlab": "6b12b0445239926bb55b4c46"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:48:46",
-      "last_run": "2026-12-09T21:49:02",
+      "last_run": "2026-12-10T09:59:12",
       "last_error": "",
       "last_ok_count": 32
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-09T21:49:41",
-      "last_run": "2026-12-09T21:49:41",
+      "last_ok_at": "2026-12-10T09:59:52",
+      "last_run": "2026-12-10T09:59:52",
       "last_error": "",
       "last_ok_count": 43
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-09T21:51:18",
+      "last_run": "2026-12-10T10:01:29",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:51:57",
-      "last_run": "2026-12-09T21:52:54",
+      "last_run": "2026-12-10T10:03:06",
       "last_error": "",
       "last_ok_count": 113
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-09T21:52:54",
+      "last_run": "2026-12-10T10:03:06",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-09T21:53:47",
-      "last_run": "2026-12-09T21:53:47",
+      "last_ok_at": "2026-12-10T10:03:58",
+      "last_run": "2026-12-10T10:03:58",
       "last_error": "",
       "last_ok_count": 1158
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Solutions Architect (Singapore)",
+        "company": "GitLab",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
+        "date": "2026-12-09",
+        "location": "Remote",
+        "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><p><strong>An overview of this role</strong></p> <p>As a Solutions Architect based in Singapore (reporting to the Asia Solutions Architect Manager), you'll join GitLab's Asia team as the trusted advisor to prospects, customers and partners across the region, helping them understand how GitLab's AI-powered DevSecOps platform addresses both technical requirements and business objectives across the entire software development lifecycle.</p> <p>You'll guide organisations through their digital transformation journeys, from planning through monitoring, using your technical and AI expertise, understanding of cloud and modern software development practices, and strong customer empathy.</p> <p>Partnering closely with your peers, Account Executives and cross-functional teams, you'll own technical evaluations, including proofs of value and workshops, shape solution architectures, and serve as the voice of the customer back to Product Management. You'll drive successful platform adoption, influence revenue growth through solution and value selling, and build long-term, trust-based relationships that showcase GitLab's differentiated position in an AI-driven DevSecOps landscape.</p> <p><strong>What you'll do</strong></p> <ul> <li>Lead technical discovery, demos, and validation to show how GitLab's AI-powered DevSecOps platform meets customers' technical and business needs across the full lifecycle.</li> <li>Drive the technical evaluation process as the directly responsible individual, including solution des",
+        "salary": "",
+        "source": "ATS·Greenhouse·gitlab",
+        "id": "6b12b0445239926bb55b4c46",
+        "score": 50,
+        "reasons": [
+          "description: devsecops"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-09"
   },
   "market": {
@@ -2935,7 +2958,8 @@
       "6fb8b21c244412f384727337",
       "a1591e65c8804e60b89f7d5f",
       "ffc99bb32a26e1d873952ab6",
-      "9b7c6a51a64c491c33b1d99b"
+      "9b7c6a51a64c491c33b1d99b",
+      "6b12b0445239926bb55b4c46"
     ],
     "companies": {
       "DXC - CDG": 6,
@@ -2947,7 +2971,7 @@
       "Sofrecom Maroc": 3,
       "GSM AL MAGHRIB": 2,
       "Cloudflare": 2,
-      "GitLab": 2,
+      "GitLab": 3,
       "Datadog": 10,
       "Okta": 6,
       "Proton": 3,
@@ -2964,7 +2988,7 @@
     "skills": {
       "aws": 20,
       "azure": 17,
-      "cloud": 41,
+      "cloud": 42,
       "cloud engineer": 6,
       "gcp": 16,
       "ci/cd": 19,
@@ -2974,7 +2998,7 @@
       "azure ad": 1,
       "entra id": 1,
       "azure devops": 2,
-      "security": 38,
+      "security": 39,
       "devops engineer": 3,
       "defender": 1,
       "iam": 5,
@@ -2982,7 +3006,7 @@
       "terraform": 12,
       "sre": 10,
       "security engineer": 14,
-      "devsecops": 2,
+      "devsecops": 3,
       "cloud security": 6,
       "site reliability": 9,
       "gitlab ci": 1,
@@ -2995,7 +3019,7 @@
     "sources": {
       "Rekrute": 23,
       "ATS·Greenhouse·cloudflare": 2,
-      "ATS·Greenhouse·gitlab": 2,
+      "ATS·Greenhouse·gitlab": 3,
       "ATS·Greenhouse·datadog": 10,
       "ATS·Greenhouse·okta": 6,
       "ATS·Greenhouse·proton": 3,
@@ -3009,7 +3033,7 @@
       "ATS·Lever·veepee": 3
     },
     "salaries": [],
-    "total": 70,
+    "total": 71,
     "prev": {
       "week": "2026-W49",
       "companies": {
