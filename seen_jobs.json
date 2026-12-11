@@ -2507,6 +2507,30 @@
       "score": 75,
       "seen_at": "2026-12-11T03:07:08",
       "key": "staff platform engineer | twilio"
+    },
+    "626aa6595ecbefacb6096afe": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-11T19:22:11",
+      "key": "azure backend engineer | alten maroc"
+    },
+    "cd572d6525ceaf383980949d": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 65,
+      "seen_at": "2026-12-11T19:22:13",
+      "key": "senior manager systems technology global safety security | datadog"
+    },
+    "ac5d95731a2d642d0e699e2e": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 70,
+      "seen_at": "2026-12-11T19:22:13",
+      "key": "staff data platform engineer | okta"
+    },
+    "752b831d6587d53feb89fc46": {
+      "source": "ATS·Greenhouse·mongodb",
+      "score": 70,
+      "seen_at": "2026-12-11T19:22:15",
+      "key": "manager billing | mongodb"
     }
   },
   "keys": {
@@ -2841,118 +2865,59 @@
     "solutions architect singapore | gitlab": "6b12b0445239926bb55b4c46",
     "senior solutions architect south korea | gitlab": "5dbb8c54b688723a9ea8f7c1",
     "senior platform engineer | twilio": "c3fa473bb582c88025a66773",
-    "staff platform engineer | twilio": "d57f1e054cc09a58d2ceae14"
+    "staff platform engineer | twilio": "d57f1e054cc09a58d2ceae14",
+    "azure backend engineer | alten maroc": "626aa6595ecbefacb6096afe",
+    "senior manager systems technology global safety security | datadog": "cd572d6525ceaf383980949d",
+    "staff data platform engineer | okta": "ac5d95731a2d642d0e699e2e",
+    "manager billing | mongodb": "752b831d6587d53feb89fc46"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:48:46",
-      "last_run": "2026-12-11T03:02:21",
+      "last_run": "2026-12-11T19:17:28",
       "last_error": "",
       "last_ok_count": 32
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-11T03:03:03",
-      "last_run": "2026-12-11T03:03:03",
+      "last_ok_at": "2026-12-11T19:18:07",
+      "last_run": "2026-12-11T19:18:07",
       "last_error": "",
-      "last_ok_count": 44
+      "last_ok_count": 45
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-11T03:04:41",
+      "last_run": "2026-12-11T19:19:44",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-06T20:51:57",
-      "last_run": "2026-12-11T03:06:18",
+      "last_run": "2026-12-11T19:21:21",
       "last_error": "",
       "last_ok_count": 113
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-11T03:06:18",
+      "last_run": "2026-12-11T19:21:21",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-11T03:07:04",
-      "last_run": "2026-12-11T03:07:04",
+      "last_ok_at": "2026-12-11T19:22:11",
+      "last_run": "2026-12-11T19:22:11",
       "last_error": "",
-      "last_ok_count": 1158
+      "last_ok_count": 1151
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Solutions Architect (Singapore)",
-        "company": "GitLab",
-        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
-        "date": "2026-12-09",
-        "location": "Remote",
-        "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><p><strong>An overview of this role</strong></p> <p>As a Solutions Architect based in Singapore (reporting to the Asia Solutions Architect Manager), you'll join GitLab's Asia team as the trusted advisor to prospects, customers and partners across the region, helping them understand how GitLab's AI-powered DevSecOps platform addresses both technical requirements and business objectives across the entire software development lifecycle.</p> <p>You'll guide organisations through their digital transformation journeys, from planning through monitoring, using your technical and AI expertise, understanding of cloud and modern software development practices, and strong customer empathy.</p> <p>Partnering closely with your peers, Account Executives and cross-functional teams, you'll own technical evaluations, including proofs of value and workshops, shape solution architectures, and serve as the voice of the customer back to Product Management. You'll drive successful platform adoption, influence revenue growth through solution and value selling, and build long-term, trust-based relationships that showcase GitLab's differentiated position in an AI-driven DevSecOps landscape.</p> <p><strong>What you'll do</strong></p> <ul> <li>Lead technical discovery, demos, and validation to show how GitLab's AI-powered DevSecOps platform meets customers' technical and business needs across the full lifecycle.</li> <li>Drive the technical evaluation process as the directly responsible individual, including solution des",
-        "salary": "",
-        "source": "ATS·Greenhouse·gitlab",
-        "id": "6b12b0445239926bb55b4c46",
-        "score": 50,
-        "reasons": [
-          "description: devsecops"
-        ]
-      },
-      {
-        "title": "Senior Solutions Architect (South Korea)",
-        "company": "GitLab",
-        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002",
-        "date": "2026-12-10",
-        "location": "Remote",
-        "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As a Senior Solutions Architect on GitLab's South Korea team, you'll be a trusted advisor to enterprise prospects, customers, and partners. You'll help them understand how GitLab's AI-powered DevSecOps platform addresses technical requirements and business objectives across the software development lifecycle. Experience working with Chaebol’s or other large conglomerate organizations is highly valued given the accounts you'll support. Using your technical expertise, knowledge of cloud and modern software development practices, and customer empathy, you'll guide organizations through digital transformation from planning through monitoring.</p> <p>You'll partner closely with our Account Executives and cross-functional teams. You'll own technical evaluations, including proofs of value and workshops, shape solution architectures, and represent the voice of the customer to product management. You'll also support GitLab's South Korea go-to-market partners, who act as our regional professional services arm, by helping enable and guide their technical delivery. Your work will drive successful platform adoption, support revenue growth through solution selling, and build long-term, trust-based relationships that show GitLab's differentiated position in an AI-driven DevSecOps landscape.</p> <h2><strong>What you’ll do</strong></h2> <ul> <li>Lead technical discovery, demonstrations, and validation to show how GitLab's AI-powered DevSecOps platform meets",
-        "salary": "",
-        "source": "ATS·Greenhouse·gitlab",
-        "id": "5dbb8c54b688723a9ea8f7c1",
-        "score": 50,
-        "reasons": [
-          "description: devsecops"
-        ]
-      },
-      {
-        "title": "Senior Platform Engineer",
-        "company": "Twilio",
-        "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397",
-        "date": "2026-12-10",
-        "location": "Remote - US",
-        "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p> <p>Join the team as Twilio’s next Senior Software Engineer, Developer Enablement.</p> <p><strong>About the job</strong></p> <p>This position is needed to build the platform that makes change at Twilio safe and routine, whether a person or an agent makes the change.</p> <p>Developer Enablement is a new pillar in Platform Engineering. We build the platform that lets engineers direct AI agents to do much of their work, safely. You’ll join one of two teams. Verification makes every change safe to ship by default. Agent Platform gives agents secure environments, identity and access so they can take part in every step from idea to production.</p> <p><strong>Responsibilities</strong></p> <p>In this role, you’ll:</p> <ul> <li>Join Verification or Agent Platform, and pitch in across both as priorities shift.</li> <li>Verification: Build pipelines and progressive delivery checks so people and agents can test and ship changes safely.</li> <li>Verification: Turn fleet-wide requirements, such as library upgrades, into merged changes across hundreds of services.</li> <li>Agent Platform: Build secure agent environments and the identity model that lets agents act on behalf of a person or team.</li> <li>Contribute to other platform teams’ code through their planning and review, and hand back work they can own.</li> <li>Direct AI agents to do much of your own engineering work, and shar",
-        "salary": "",
-        "source": "ATS·Greenhouse·twilio",
-        "id": "c3fa473bb582c88025a66773",
-        "score": 65,
-        "reasons": [
-          "platform engineer",
-          "description: platform engineer"
-        ]
-      },
-      {
-        "title": "Staff Platform Engineer",
-        "company": "Twilio",
-        "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-        "date": "2026-12-10",
-        "location": "Remote - US",
-        "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p> <p>Join the team as Twilio’s next Staff Software Engineer, Developer Enablement.</p> <p><strong>About the job</strong></p> <p>This position is needed to set the technical direction for the platform that makes change at Twilio safe and routine, whether a person or an agent makes the change.</p> <p>Developer Enablement is a new pillar in Platform Engineering. We build the platform that lets engineers direct AI agents to do much of their work, safely. You’ll set the technical direction for one of two teams. Verification makes every change safe to ship by default. Agent Platform gives agents secure environments, identity and access so they can take part in every step from idea to production.</p> <p><strong>Responsibilities</strong></p> <p>In this role, you’ll:</p> <ul> <li>Set the technical direction and roadmap for Verification or Agent Platform, and see it adopted across Platform Engineering.</li> <li>Verification: Design the verification and progressive delivery architecture that lets critical deploy paths gate on an automated signal.</li> <li>Agent Platform: Design how agents get identity, access and isolation, with credentials kept in a central gateway and every action audited.</li> <li>Lead embedded work with other platform teams: agree the terms, land the changes, and hand ownership back.</li> <li>Take designs through security and architecture review, and write the",
-        "salary": "",
-        "source": "ATS·Greenhouse·twilio",
-        "id": "d57f1e054cc09a58d2ceae14",
-        "score": 75,
-        "reasons": [
-          "platform engineer",
-          "description: security + platform engineer"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-09"
+    "buffer": [],
+    "last_sent_date": "2026-12-11"
   },
   "market": {
     "week": "2026-W50",
@@ -3031,23 +2996,32 @@
       "5dbb8c54b688723a9ea8f7c1",
       "f3a267c56e4e51ab2ae9ff87",
       "c3fa473bb582c88025a66773",
-      "d57f1e054cc09a58d2ceae14"
+      "d57f1e054cc09a58d2ceae14",
+      "626aa6595ecbefacb6096afe",
+      "cd572d6525ceaf383980949d",
+      "ac5d95731a2d642d0e699e2e",
+      "bf19373e4883c82b66477fdb",
+      "34de3df614736c70d3f3c2ef",
+      "6fc7c77d6c7e92abde9b96aa",
+      "3baf869e9dcb8aeac878d3bb",
+      "4673fe9e2d71d0c812a0b89c",
+      "752b831d6587d53feb89fc46"
     ],
     "companies": {
       "DXC - CDG": 6,
       "Groupe Label'Vie - Carrefour": 1,
       "CGI Technologies et Solutions Maroc": 3,
-      "ALTEN Maroc": 5,
+      "ALTEN Maroc": 6,
       "BearingPoint": 1,
       "Hyundai (Global Engines)": 1,
       "Sofrecom Maroc": 3,
       "GSM AL MAGHRIB": 2,
       "Cloudflare": 2,
       "GitLab": 4,
-      "Datadog": 11,
-      "Okta": 6,
+      "Datadog": 12,
+      "Okta": 12,
       "Proton": 3,
-      "MongoDB": 2,
+      "MongoDB": 3,
       "Twilio": 5,
       "Stripe": 5,
       "Asana": 3,
@@ -3058,44 +3032,44 @@
       "Raedy": 1
     },
     "skills": {
-      "aws": 20,
-      "azure": 17,
-      "cloud": 44,
-      "cloud engineer": 6,
-      "gcp": 16,
-      "ci/cd": 19,
-      "devops": 16,
+      "aws": 24,
+      "azure": 19,
+      "cloud": 49,
+      "cloud engineer": 7,
+      "gcp": 17,
+      "ci/cd": 20,
+      "devops": 17,
       "docker": 1,
-      "kubernetes": 21,
+      "kubernetes": 25,
       "azure ad": 1,
-      "entra id": 1,
+      "entra id": 2,
       "azure devops": 2,
-      "security": 42,
+      "security": 45,
       "devops engineer": 3,
       "defender": 1,
       "iam": 5,
-      "infrastructure as code": 9,
-      "terraform": 12,
-      "sre": 10,
+      "infrastructure as code": 10,
+      "terraform": 15,
+      "sre": 14,
       "security engineer": 14,
       "devsecops": 4,
       "cloud security": 7,
-      "site reliability": 9,
+      "site reliability": 13,
       "gitlab ci": 1,
       "identity and access management": 4,
       "cloud architect": 1,
       "cloud security engineer": 1,
       "zero trust": 1,
-      "platform engineer": 4
+      "platform engineer": 6
     },
     "sources": {
-      "Rekrute": 23,
+      "Rekrute": 24,
       "ATS·Greenhouse·cloudflare": 2,
       "ATS·Greenhouse·gitlab": 4,
-      "ATS·Greenhouse·datadog": 11,
-      "ATS·Greenhouse·okta": 6,
+      "ATS·Greenhouse·datadog": 12,
+      "ATS·Greenhouse·okta": 12,
       "ATS·Greenhouse·proton": 3,
-      "ATS·Greenhouse·mongodb": 2,
+      "ATS·Greenhouse·mongodb": 3,
       "ATS·Greenhouse·twilio": 5,
       "ATS·Greenhouse·stripe": 5,
       "ATS·Greenhouse·asana": 3,
@@ -3105,7 +3079,7 @@
       "ATS·Lever·veepee": 3
     },
     "salaries": [],
-    "total": 75,
+    "total": 84,
     "prev": {
       "week": "2026-W49",
       "companies": {
@@ -3207,7 +3181,7 @@
     "alten maroc": {
       "domain": "alten.net",
       "emails": [],
-      "updated_at": "2026-11-27T11:09:51"
+      "updated_at": "2026-12-11T19:22:30"
     },
     "cnexia": {
       "domain": "cnexia.com",
