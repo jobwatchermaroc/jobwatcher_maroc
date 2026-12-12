@@ -2531,6 +2531,18 @@
       "score": 70,
       "seen_at": "2026-12-11T19:22:15",
       "key": "manager billing | mongodb"
+    },
+    "234c272464b98400d3031de5": {
+      "source": "Dreamjob API",
+      "score": 100,
+      "seen_at": "2026-12-12T10:12:42",
+      "key": "offres d 8217 emploi chez kenzup a casablanca pour 2 ingenieurs devops et devsecops experimentes"
+    },
+    "e6bd14dafbff0e510f69f1e6": {
+      "source": "ATS·Greenhouse·airbnb",
+      "score": 100,
+      "seen_at": "2026-12-12T10:12:48",
+      "key": "staff client platform engineer tech foundations | airbnb"
     }
   },
   "keys": {
@@ -2869,48 +2881,50 @@
     "azure backend engineer | alten maroc": "626aa6595ecbefacb6096afe",
     "senior manager systems technology global safety security | datadog": "cd572d6525ceaf383980949d",
     "staff data platform engineer | okta": "ac5d95731a2d642d0e699e2e",
-    "manager billing | mongodb": "752b831d6587d53feb89fc46"
+    "manager billing | mongodb": "752b831d6587d53feb89fc46",
+    "offres d 8217 emploi chez kenzup a casablanca pour 2 ingenieurs devops et devsecops experimentes": "234c272464b98400d3031de5",
+    "staff client platform engineer tech foundations | airbnb": "e6bd14dafbff0e510f69f1e6"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-06T20:48:46",
-      "last_run": "2026-12-11T19:17:28",
+      "last_ok_at": "2026-12-12T10:08:49",
+      "last_run": "2026-12-12T10:08:49",
       "last_error": "",
-      "last_ok_count": 32
+      "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-11T19:18:07",
-      "last_run": "2026-12-11T19:18:07",
+      "last_ok_at": "2026-12-12T10:09:28",
+      "last_run": "2026-12-12T10:09:28",
       "last_error": "",
       "last_ok_count": 45
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-11T19:19:44",
+      "last_run": "2026-12-12T10:11:05",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
-      "last_ok_at": "2026-12-06T20:51:57",
-      "last_run": "2026-12-11T19:21:21",
+      "last_ok_at": "2026-12-12T10:11:56",
+      "last_run": "2026-12-12T10:11:56",
       "last_error": "",
-      "last_ok_count": 113
+      "last_ok_count": 120
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-11T19:21:21",
+      "last_run": "2026-12-12T10:11:56",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-11T19:22:11",
-      "last_run": "2026-12-11T19:22:11",
+      "last_ok_at": "2026-12-12T10:12:42",
+      "last_run": "2026-12-12T10:12:42",
       "last_error": "",
       "last_ok_count": 1151
     }
@@ -3005,7 +3019,18 @@
       "6fc7c77d6c7e92abde9b96aa",
       "3baf869e9dcb8aeac878d3bb",
       "4673fe9e2d71d0c812a0b89c",
-      "752b831d6587d53feb89fc46"
+      "752b831d6587d53feb89fc46",
+      "234c272464b98400d3031de5",
+      "66bce95b9409453999441e3b",
+      "031601d2c6479df42e30a7a0",
+      "29012cf3af675dc641b65f17",
+      "af97816a2d1dc09c4d1726f0",
+      "c05d01175fd770a286b1fea3",
+      "3dc51c69ba9fbf2202e6952b",
+      "ca5c6b2a684c63b24757df22",
+      "e7832135a0c44d42900c38d1",
+      "900cfacd200f7368ed296e29",
+      "e6bd14dafbff0e510f69f1e6"
     ],
     "companies": {
       "DXC - CDG": 6,
@@ -3029,38 +3054,40 @@
       "Discord": 5,
       "Duolingo": 2,
       "veepee": 3,
-      "Raedy": 1
+      "Raedy": 1,
+      "Inconnu": 10,
+      "Airbnb": 1
     },
     "skills": {
-      "aws": 24,
-      "azure": 19,
-      "cloud": 49,
+      "aws": 25,
+      "azure": 20,
+      "cloud": 54,
       "cloud engineer": 7,
-      "gcp": 17,
+      "gcp": 18,
       "ci/cd": 20,
-      "devops": 17,
+      "devops": 20,
       "docker": 1,
       "kubernetes": 25,
       "azure ad": 1,
       "entra id": 2,
       "azure devops": 2,
-      "security": 45,
-      "devops engineer": 3,
+      "security": 50,
+      "devops engineer": 5,
       "defender": 1,
-      "iam": 5,
+      "iam": 6,
       "infrastructure as code": 10,
       "terraform": 15,
       "sre": 14,
-      "security engineer": 14,
-      "devsecops": 4,
+      "security engineer": 15,
+      "devsecops": 5,
       "cloud security": 7,
       "site reliability": 13,
       "gitlab ci": 1,
       "identity and access management": 4,
       "cloud architect": 1,
       "cloud security engineer": 1,
-      "zero trust": 1,
-      "platform engineer": 6
+      "zero trust": 2,
+      "platform engineer": 7
     },
     "sources": {
       "Rekrute": 24,
@@ -3076,10 +3103,13 @@
       "ATS·Greenhouse·figma": 1,
       "ATS·Greenhouse·discord": 5,
       "ATS·Greenhouse·duolingo": 2,
-      "ATS·Lever·veepee": 3
+      "ATS·Lever·veepee": 3,
+      "Dreamjob API": 1,
+      "Dreamjob": 9,
+      "ATS·Greenhouse·airbnb": 1
     },
     "salaries": [],
-    "total": 84,
+    "total": 95,
     "prev": {
       "week": "2026-W49",
       "companies": {
@@ -3299,6 +3329,11 @@
       "domain": "",
       "emails": [],
       "updated_at": "2026-11-21T00:02:22"
+    },
+    "airbnb": {
+      "domain": "airbnb.com",
+      "emails": [],
+      "updated_at": "2026-12-12T10:12:59"
     }
   }
 }
