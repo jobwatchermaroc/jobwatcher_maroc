@@ -2579,6 +2579,18 @@
       "score": 65,
       "seen_at": "2026-12-14T23:37:00",
       "key": "program manager security business enablement | stripe"
+    },
+    "bb227188f6eedc34580d6569": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-15T17:02:50",
+      "key": "ingenieur systeme virtualisation et cloud f h | sofrecom maroc"
+    },
+    "019b9dfbfd954e889e879eb2": {
+      "source": "ATS·Greenhouse·stripe",
+      "score": 60,
+      "seen_at": "2026-12-15T17:02:55",
+      "key": "security grc staff program manager | stripe"
     }
   },
   "keys": {
@@ -2925,54 +2937,89 @@
     "senior majors account executive austin | cloudflare": "5bb8f6c326999d3903d2cb79",
     "senior security engineer security incident response team sirt | datadog": "3d163ee6e68d4f1ee811cb6a",
     "internal audit manager | okta": "418fdcc1418d16d13e5b1f31",
-    "program manager security business enablement | stripe": "d9e7dd17cadab9af74815dcd"
+    "program manager security business enablement | stripe": "d9e7dd17cadab9af74815dcd",
+    "ingenieur systeme virtualisation et cloud f h | sofrecom maroc": "bb227188f6eedc34580d6569",
+    "security grc staff program manager | stripe": "019b9dfbfd954e889e879eb2"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-14T23:32:17",
+      "last_run": "2026-12-15T16:57:59",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-14T23:32:55",
-      "last_run": "2026-12-14T23:32:55",
+      "last_ok_at": "2026-12-15T16:58:44",
+      "last_run": "2026-12-15T16:58:44",
       "last_error": "",
-      "last_ok_count": 44
+      "last_ok_count": 43
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-14T23:34:32",
+      "last_run": "2026-12-15T17:00:21",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:11:56",
-      "last_run": "2026-12-14T23:36:09",
+      "last_run": "2026-12-15T17:02:01",
       "last_error": "",
       "last_ok_count": 120
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-14T23:36:09",
+      "last_run": "2026-12-15T17:02:01",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-14T23:36:56",
-      "last_run": "2026-12-14T23:36:56",
+      "last_ok_at": "2026-12-15T17:02:50",
+      "last_run": "2026-12-15T17:02:50",
       "last_error": "",
-      "last_ok_count": 1152
+      "last_ok_count": 1148
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Ingénieur Système virtualisation et Cloud (F/H)",
+        "company": "Sofrecom Maroc",
+        "url": "https://www.rekrute.com/offre-emploi-ingenieur-systeme-virtualisation-et-cloud-fh-recrutement-sofrecom-maroc-rabat-189661.html",
+        "date": "15/12/2026",
+        "location": "Rabat (Maroc)",
+        "description": "ingénieur système virtualisation et cloud ayant une expérience pratique de vmware vsphere et première expérience en exploitation, support informatique ou administration systèmes et réseaux. connaissance des images de machines virtuelles (templates ou ova). bases en systèmes (linux ou windows) et en réseau ip (sous-réseaux, routage). rigueur dans l’exécution des procédures, qualité des comptes rendus et capacité à alerter au bon moment.",
+        "source": "Rekrute",
+        "offer_id": "189661",
+        "id": "bb227188f6eedc34580d6569",
+        "score": 65,
+        "reasons": [
+          "cloud",
+          "description: cloud"
+        ]
+      },
+      {
+        "title": "Security GRC, Staff Program Manager",
+        "company": "Stripe",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486684",
+        "date": "2026-12-15",
+        "location": "US - Premium",
+        "description": "<p><strong>Security GRC, Staff Program Manager</strong></p> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>The Stripe Security team is dedicated to improving the security of Stripe and its users. Our users trust us with some of their most sensitive information, and we make security a first-class consideration in everything we do. Security concerns are ever-evolving, creating an extremely dynamic environment for the Security team.</p> <p>Security Governance, Risk, and Compliance (SGRC) helps Stripe understand and manage security risk and demonstrate how its security program meets applicable requirements. We support regulatory and commercial audits, assess how new regulations affect Stripe's security program, maintain security policies and standards, and help Stripe's legal entities understand and report on their security risks and controls. We also assess third-party security risk to inform onboarding and risk decisions.</p> <h2><strong>What you will do</strong></h2> <p>As a Staff Program Manager on the SGRC team, part of Stripe's Office of the CISO, you'll be an individual contributor leading security compliance and regulatory work. You'll lead our most complex regulatory examinations and commercial audits, conduct technical deep dives, turn new regulatory requirements into clear actions for control owners, and help Stripe’s legal entities' leadership understand where controls are working and where risks need attention. You’ll represent the Security team in audit engagements, articulate how Stripe's security controls are designed and how they operate, and ensure that compliance obligations across a complex global regulatory landscape are met with consistency and rigor. You'll also improve how we collect evidence, track remediation, and report on risk so teams can respond consistently as Stripe grows.</p> <h3><strong>Responsibilities</strong></h3> <ul> <li>Lead Security’s work on complex regulatory examinations, technology audits, and other compliance assessments. Represent Security in technical walkthroughs, coordinate evidence and responses, and drive follow-up on findings.</li> <li>Review new and changing regulatory requirements for security with Legal, Compliance, and Security. Map applicable requirements to existing controls, identify gaps, and agree on owners and next steps.</li> <li>Partner with control owners to assess how security controls are designed and whether they wo",
+        "salary": "",
+        "source": "ATS·Greenhouse·stripe",
+        "id": "019b9dfbfd954e889e879eb2",
+        "score": 60,
+        "reasons": [
+          "security",
+          "description: security"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-14"
   },
   "market": {
@@ -3042,7 +3089,9 @@
       "5bb8f6c326999d3903d2cb79",
       "3d163ee6e68d4f1ee811cb6a",
       "418fdcc1418d16d13e5b1f31",
-      "d9e7dd17cadab9af74815dcd"
+      "d9e7dd17cadab9af74815dcd",
+      "bb227188f6eedc34580d6569",
+      "019b9dfbfd954e889e879eb2"
     ],
     "companies": {
       "ALTEN Maroc": 5,
@@ -3052,7 +3101,7 @@
       "CGI Technologies et Solutions Maroc": 1,
       "BearingPoint": 1,
       "Hyundai (Global Engines)": 1,
-      "Sofrecom Maroc": 4,
+      "Sofrecom Maroc": 5,
       "GSM AL MAGHRIB": 1,
       "Cloudflare": 3,
       "GitLab": 4,
@@ -3061,7 +3110,7 @@
       "Proton": 3,
       "MongoDB": 1,
       "Twilio": 4,
-      "Stripe": 3,
+      "Stripe": 4,
       "Asana": 3,
       "Discord": 4,
       "Airbnb": 1,
@@ -3075,12 +3124,12 @@
       "ci/cd": 15,
       "devops": 12,
       "aws": 17,
-      "cloud": 37,
+      "cloud": 38,
       "gcp": 12,
       "kubernetes": 15,
       "cloud engineer": 5,
       "docker": 2,
-      "security": 36,
+      "security": 37,
       "devops engineer": 3,
       "defender": 1,
       "gitlab ci": 3,
@@ -3101,7 +3150,7 @@
       "security cloud": 1
     },
     "sources": {
-      "Rekrute": 21,
+      "Rekrute": 22,
       "ATS·Greenhouse·cloudflare": 3,
       "ATS·Greenhouse·gitlab": 4,
       "ATS·Greenhouse·datadog": 7,
@@ -3109,7 +3158,7 @@
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 1,
       "ATS·Greenhouse·twilio": 4,
-      "ATS·Greenhouse·stripe": 3,
+      "ATS·Greenhouse·stripe": 4,
       "ATS·Greenhouse·asana": 3,
       "ATS·Greenhouse·discord": 4,
       "ATS·Greenhouse·airbnb": 1,
@@ -3117,7 +3166,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 65,
+    "total": 67,
     "prev": {
       "week": "2026-W50",
       "companies": {
