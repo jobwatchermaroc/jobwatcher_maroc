@@ -2597,6 +2597,30 @@
       "score": 60,
       "seen_at": "2026-12-16T07:55:56",
       "key": "software engineer 2 atlas growth partner integrations | mongodb"
+    },
+    "78a97857c4def4c44fb02b5a": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-16T18:32:02",
+      "key": "data scientist machine learning engineer f h | cgi technologies et solutions maroc"
+    },
+    "df6bcf70798cbc9d24ffeed6": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-16T18:32:02",
+      "key": "ingenieur devsecops securite cloud f h | sofrecom maroc"
+    },
+    "bcbf10a9644c83cf96fde213": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 70,
+      "seen_at": "2026-12-16T18:32:03",
+      "key": "senior software engineer | okta"
+    },
+    "3aa80fcd0dcb4c19b803cf62": {
+      "source": "ATS·Greenhouse·airbnb",
+      "score": 70,
+      "seen_at": "2026-12-16T18:32:08",
+      "key": "staff technical program manager app cloud infrastructure | airbnb"
     }
   },
   "keys": {
@@ -2644,7 +2668,7 @@
     "rejoignez intelcia tech avec 4 postes ouverts en ingenierie cloud": "af97816a2d1dc09c4d1726f0",
     "product security engineer | proton": "af7a57916ba0de60793e85d5",
     "ai security research red team engineer | cloudflare": "5e40a10397142bc603fb4bc2",
-    "ingenieur devsecops securite cloud f h | sofrecom maroc": "05576e0743485d0c99ccd410",
+    "ingenieur devsecops securite cloud f h | sofrecom maroc": "df6bcf70798cbc9d24ffeed6",
     "regional security manager bay area | discord": "a419da5ae3c9e7e746e68458",
     "maroc climate and security recrute des televendeurs francophones": "3dc51c69ba9fbf2202e6952b",
     "iam security engineer | cloudflare": "144f188dafd5f4c5b34b2d53",
@@ -2731,7 +2755,7 @@
     "senior cloud network engineer | cnexia tech": "bf04351b8c3da3ede9c09b2c",
     "senior software engineer zero trust client | cloudflare": "dfd571237a27b85a69895581",
     "lead technique devops n3 f h | cgi technologies et solutions maroc": "c2429e1c289523405cf4b928",
-    "data scientist machine learning engineer f h | cgi technologies et solutions maroc": "0451a9b50fc63cb89c1aad64",
+    "data scientist machine learning engineer f h | cgi technologies et solutions maroc": "78a97857c4def4c44fb02b5a",
     "senior oracle security and ai engineer | cloudflare": "4d8db25e3748a1159d72ba6d",
     "senior software engineer source security | datadog": "7f12e8c194b8f90f826d26d4",
     "senior systems engineer application security | cloudflare": "f2830cc2895a5c9b25214b42",
@@ -2946,103 +2970,57 @@
     "program manager security business enablement | stripe": "d9e7dd17cadab9af74815dcd",
     "ingenieur systeme virtualisation et cloud f h | sofrecom maroc": "bb227188f6eedc34580d6569",
     "security grc staff program manager | stripe": "019b9dfbfd954e889e879eb2",
-    "software engineer 2 atlas growth partner integrations | mongodb": "a9ff6609cb47df724a4e20f2"
+    "software engineer 2 atlas growth partner integrations | mongodb": "a9ff6609cb47df724a4e20f2",
+    "senior software engineer | okta": "bcbf10a9644c83cf96fde213",
+    "staff technical program manager app cloud infrastructure | airbnb": "3aa80fcd0dcb4c19b803cf62"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-16T07:51:13",
+      "last_run": "2026-12-16T18:27:13",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-16T07:51:51",
-      "last_run": "2026-12-16T07:51:51",
+      "last_ok_at": "2026-12-16T18:27:56",
+      "last_run": "2026-12-16T18:27:56",
       "last_error": "",
-      "last_ok_count": 43
+      "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-16T07:53:29",
+      "last_run": "2026-12-16T18:29:34",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:11:56",
-      "last_run": "2026-12-16T07:55:05",
+      "last_run": "2026-12-16T18:31:11",
       "last_error": "",
       "last_ok_count": 120
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-16T07:55:05",
+      "last_run": "2026-12-16T18:31:11",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-16T07:55:53",
-      "last_run": "2026-12-16T07:55:53",
+      "last_ok_at": "2026-12-16T18:32:02",
+      "last_run": "2026-12-16T18:32:02",
       "last_error": "",
-      "last_ok_count": 1147
+      "last_ok_count": 1146
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Ingénieur Système virtualisation et Cloud (F/H)",
-        "company": "Sofrecom Maroc",
-        "url": "https://www.rekrute.com/offre-emploi-ingenieur-systeme-virtualisation-et-cloud-fh-recrutement-sofrecom-maroc-rabat-189661.html",
-        "date": "15/12/2026",
-        "location": "Rabat (Maroc)",
-        "description": "ingénieur système virtualisation et cloud ayant une expérience pratique de vmware vsphere et première expérience en exploitation, support informatique ou administration systèmes et réseaux. connaissance des images de machines virtuelles (templates ou ova). bases en systèmes (linux ou windows) et en réseau ip (sous-réseaux, routage). rigueur dans l’exécution des procédures, qualité des comptes rendus et capacité à alerter au bon moment.",
-        "source": "Rekrute",
-        "offer_id": "189661",
-        "id": "bb227188f6eedc34580d6569",
-        "score": 65,
-        "reasons": [
-          "cloud",
-          "description: cloud"
-        ]
-      },
-      {
-        "title": "Security GRC, Staff Program Manager",
-        "company": "Stripe",
-        "url": "https://stripe.com/jobs/search?gh_jid=8486684",
-        "date": "2026-12-15",
-        "location": "US - Premium",
-        "description": "<p><strong>Security GRC, Staff Program Manager</strong></p> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>The Stripe Security team is dedicated to improving the security of Stripe and its users. Our users trust us with some of their most sensitive information, and we make security a first-class consideration in everything we do. Security concerns are ever-evolving, creating an extremely dynamic environment for the Security team.</p> <p>Security Governance, Risk, and Compliance (SGRC) helps Stripe understand and manage security risk and demonstrate how its security program meets applicable requirements. We support regulatory and commercial audits, assess how new regulations affect Stripe's security program, maintain security policies and standards, and help Stripe's legal entities understand and report on their security risks and controls. We also assess third-party security risk to inform onboarding and risk decisions.</p> <h2><strong>What you will do</strong></h2> <p>As a Staff Program Manager on the SGRC team, part of Stripe's Office of the CISO, you'll be an individual contributor leading security compliance and regulatory work. You'll lead our most complex regulatory examinations and commercial audits, conduct technical deep dives, turn new regulatory requirements into clear actions for control owners, and help Stripe’s legal entities' leadership understand where controls are working and where risks need attention. You’ll represent the Security team in audit engagements, articulate how Stripe's security controls are designed and how they operate, and ensure that compliance obligations across a complex global regulatory landscape are met with consistency and rigor. You'll also improve how we collect evidence, track remediation, and report on risk so teams can respond consistently as Stripe grows.</p> <h3><strong>Responsibilities</strong></h3> <ul> <li>Lead Security’s work on complex regulatory examinations, technology audits, and other compliance assessments. Represent Security in technical walkthroughs, coordinate evidence and responses, and drive follow-up on findings.</li> <li>Review new and changing regulatory requirements for security with Legal, Compliance, and Security. Map applicable requirements to existing controls, identify gaps, and agree on owners and next steps.</li> <li>Partner with control owners to assess how security controls are designed and whether they wo",
-        "salary": "",
-        "source": "ATS·Greenhouse·stripe",
-        "id": "019b9dfbfd954e889e879eb2",
-        "score": 60,
-        "reasons": [
-          "security",
-          "description: security"
-        ]
-      },
-      {
-        "title": "Software Engineer 2, Atlas Growth Partner Integrations",
-        "company": "MongoDB",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
-        "date": "2026-12-15",
-        "location": "New York City",
-        "description": "<p>MongoDB Atlas is our developer data platform that accounts for 65% of the company’s revenue. It allows users to deploy fault-tolerant, secure, globally distributed MongoDB clusters in just minutes, as well as set up APIs, deploy applications, visualize data and more.</p> <p>We’re looking for an associate-level Software Engineer (Software Engineer 2) to join the Atlas Growth Partner Integrations team, focused on how partners and AI-native platforms connect to and act on behalf of MongoDB Atlas users. This team owns our Partner Integrations platform, our native integrations with companies like Vercel and Azure, and supports the delegated-access and OAuth infrastructure that underpins them, in close partnership with our IAM organization.</p> <p>In this role, you'll work on both backend and frontend systems that power our partner-facing APIs, native integration connectors, and the self-service console partners will use to register and manage their integrations. You'll collaborate closely with Product, IAM, and Partner Program teams to build and scale the platform that lets partners and AI tools connect securely to Atlas to perform actions on behalf of their users.</p> <p>You’ll also play a role in evolving how partners and AI-native platforms integrate with Atlas, from self-service OAuth app registration to new native integrations, as we grow our ecosystem, marketplace expansion, and reach new customers.</p> <p>This is a hybrid role based in New York City.</p> <p><strong>Responsibilities</strong></p> <ul> <li>Build and maintain scalable backend services that power the Partner API platform, delegated access, and OAuth-based integrations</li> <li>Develop and evolve public-facing APIs and native integrations with partner platforms such as Vercel and Azure</li> <li>Contribute to self-service partner onboarding, including OAuth app registration, client management, and partner-facing documentation and tooling</li> <li>Improve observability, reliability, and security across partner-facing systems, including rate limiting, abuse protection, and audit trails for partner and AI-client activity</li> <li>Participate in technical design discussions and code reviews</li> <li>Uphold engineering best practices and help drive a culture of quality, customer focus, and continuous learning</li> <li>Participate in the 24/7 team on-call rotation, responding to critical incidents and ensuring service reliability with support from team playbooks and escalation paths</li> <li>Own our <a href=\"https://www.mongodb.com/company/values\">core values</a> and <a href=\"https://www.mongodb.com/company/leadership-principles\">leadership principles</a> in all that you do</li> </ul> <p><strong>Basic Qualifications</strong></p> <ul> <li>1+ years of professional software engineering experience, including backend development with a compiled language such as Java or C#</li> <li>Hands-on experience with modern JavaScript libraries and frameworks</li> <li>Solid understanding of distributed s",
-        "salary": "",
-        "source": "ATS·Greenhouse·mongodb",
-        "id": "a9ff6609cb47df724a4e20f2",
-        "score": 60,
-        "reasons": [
-          "description: azure + iam"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-14"
+    "buffer": [],
+    "last_sent_date": "2026-12-16"
   },
   "market": {
     "week": "2026-W51",
@@ -3114,56 +3092,60 @@
       "d9e7dd17cadab9af74815dcd",
       "bb227188f6eedc34580d6569",
       "019b9dfbfd954e889e879eb2",
-      "a9ff6609cb47df724a4e20f2"
+      "a9ff6609cb47df724a4e20f2",
+      "78a97857c4def4c44fb02b5a",
+      "df6bcf70798cbc9d24ffeed6",
+      "bcbf10a9644c83cf96fde213",
+      "3aa80fcd0dcb4c19b803cf62"
     ],
     "companies": {
       "ALTEN Maroc": 5,
       "Raedy": 1,
       "DXC - CDG": 6,
       "Groupe Label'Vie - Carrefour": 1,
-      "CGI Technologies et Solutions Maroc": 1,
+      "CGI Technologies et Solutions Maroc": 2,
       "BearingPoint": 1,
       "Hyundai (Global Engines)": 1,
-      "Sofrecom Maroc": 5,
+      "Sofrecom Maroc": 6,
       "GSM AL MAGHRIB": 1,
       "Cloudflare": 3,
       "GitLab": 4,
       "Datadog": 7,
-      "Okta": 7,
+      "Okta": 8,
       "Proton": 3,
       "MongoDB": 2,
       "Twilio": 4,
       "Stripe": 4,
       "Asana": 3,
       "Discord": 4,
-      "Airbnb": 1,
+      "Airbnb": 2,
       "Duolingo": 2,
       "veepee": 2
     },
     "skills": {
-      "azure": 16,
+      "azure": 18,
       "entra id": 1,
       "azure devops": 2,
       "ci/cd": 15,
       "devops": 12,
-      "aws": 17,
-      "cloud": 38,
-      "gcp": 12,
-      "kubernetes": 15,
+      "aws": 19,
+      "cloud": 42,
+      "gcp": 13,
+      "kubernetes": 17,
       "cloud engineer": 5,
       "docker": 2,
-      "security": 38,
+      "security": 39,
       "devops engineer": 3,
       "defender": 1,
       "gitlab ci": 3,
-      "terraform": 12,
+      "terraform": 13,
       "iam": 4,
-      "infrastructure as code": 5,
+      "infrastructure as code": 6,
       "sre": 6,
-      "devsecops": 4,
+      "devsecops": 5,
       "cloud security": 6,
       "site reliability": 8,
-      "platform engineer": 5,
+      "platform engineer": 6,
       "cloud architect": 1,
       "cloud security engineer": 1,
       "security engineer": 13,
@@ -3173,23 +3155,23 @@
       "security cloud": 1
     },
     "sources": {
-      "Rekrute": 22,
+      "Rekrute": 24,
       "ATS·Greenhouse·cloudflare": 3,
       "ATS·Greenhouse·gitlab": 4,
       "ATS·Greenhouse·datadog": 7,
-      "ATS·Greenhouse·okta": 7,
+      "ATS·Greenhouse·okta": 8,
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 2,
       "ATS·Greenhouse·twilio": 4,
       "ATS·Greenhouse·stripe": 4,
       "ATS·Greenhouse·asana": 3,
       "ATS·Greenhouse·discord": 4,
-      "ATS·Greenhouse·airbnb": 1,
+      "ATS·Greenhouse·airbnb": 2,
       "ATS·Greenhouse·duolingo": 2,
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 68,
+    "total": 72,
     "prev": {
       "week": "2026-W50",
       "companies": {
