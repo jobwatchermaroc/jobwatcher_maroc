@@ -2621,6 +2621,12 @@
       "score": 70,
       "seen_at": "2026-12-16T18:32:08",
       "key": "staff technical program manager app cloud infrastructure | airbnb"
+    },
+    "0402eb9998548fa0940bec66": {
+      "source": "ATS·Greenhouse·stripe",
+      "score": 60,
+      "seen_at": "2026-12-17T13:24:18",
+      "key": "staff program manager security business enablement | stripe"
     }
   },
   "keys": {
@@ -2972,54 +2978,72 @@
     "security grc staff program manager | stripe": "019b9dfbfd954e889e879eb2",
     "software engineer 2 atlas growth partner integrations | mongodb": "a9ff6609cb47df724a4e20f2",
     "senior software engineer | okta": "bcbf10a9644c83cf96fde213",
-    "staff technical program manager app cloud infrastructure | airbnb": "3aa80fcd0dcb4c19b803cf62"
+    "staff technical program manager app cloud infrastructure | airbnb": "3aa80fcd0dcb4c19b803cf62",
+    "staff program manager security business enablement | stripe": "0402eb9998548fa0940bec66"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-17T06:17:59",
+      "last_run": "2026-12-17T13:19:25",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-17T06:18:33",
-      "last_run": "2026-12-17T06:18:33",
+      "last_ok_at": "2026-12-17T13:20:05",
+      "last_run": "2026-12-17T13:20:05",
       "last_error": "",
       "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-17T06:20:10",
+      "last_run": "2026-12-17T13:21:42",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:11:56",
-      "last_run": "2026-12-17T06:21:47",
+      "last_run": "2026-12-17T13:23:20",
       "last_error": "",
       "last_ok_count": 120
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-17T06:21:47",
+      "last_run": "2026-12-17T13:23:20",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-17T06:22:35",
-      "last_run": "2026-12-17T06:22:35",
+      "last_ok_at": "2026-12-17T13:24:13",
+      "last_run": "2026-12-17T13:24:13",
       "last_error": "",
-      "last_ok_count": 1145
+      "last_ok_count": 1144
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Staff Program Manager, Security Business Enablement",
+        "company": "Stripe",
+        "url": "https://stripe.com/jobs/search?gh_jid=8488861",
+        "date": "2026-12-17",
+        "location": "US - National",
+        "description": "<h1><strong>Staff Program Manager, Security Business Enablement</strong></h1> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>Security Business Enablement (SBE) is Stripe's commercial security function: the interface between Stripe's internal security program and its go-to-market organization. We make sure security and compliance requirements do not block, delay, or devalue Stripe's deals. This work is about customer trust. Businesses entrust Stripe with critical financial infrastructure, and their security teams need confidence that Stripe meets rigorous standards before, during, and after the sale. We make that trust tangible with accurate, consistent evidence of Stripe's security posture.</p> <p>SBE's mandate is growing. In addition to keeping deals moving, we are building Stripe's public security narrative and equipping executives to communicate it with confidence. That means establishing a more public presence for Stripe's security and trust story, telling it through our security website, blog, executive briefings, and Stripe Sessions, and making Stripe's security, fraud detection, and prevention capabilities a visible competitive differentiator. If you are energized by turning customer trust into evidence-based confidence, we want to hear from you.</p> <h2><strong>What you will do</strong></h2> <p>As a senior Program Manager on the SBE team, part of Stripe's Office of the CISO, you will lead how Stripe meets the security expectations of its largest and most demanding customers and partners. You will own SBE's most complex deals, extend our coverage to the companies Stripe acquires, and design the processes, tooling, and automation that let SBE support a growing go-to-market organization. You will know how Stripe's systems, products, and acquired businesses fit together well enough to explain our cybersecurity, fraud detection, and prevention capabilities with authority, whether you are in a technical deep dive or an executive briefing. Success means security reviews speed up deals across Stripe and its acquired businesses, and customers and partners see Stripe as a trusted part of the financial ecosystem.</p> <h3><strong>Responsibilities</strong></h3> <ul> <li>Act as a senior security subject matter expert for strategic customers and partners, leading the most complex security reviews, due diligence requests, and negotiations, including those with global financial institutio",
+        "salary": "",
+        "source": "ATS·Greenhouse·stripe",
+        "id": "0402eb9998548fa0940bec66",
+        "score": 60,
+        "reasons": [
+          "security",
+          "description: security"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-16"
   },
   "market": {
@@ -3096,7 +3120,8 @@
       "78a97857c4def4c44fb02b5a",
       "df6bcf70798cbc9d24ffeed6",
       "bcbf10a9644c83cf96fde213",
-      "3aa80fcd0dcb4c19b803cf62"
+      "3aa80fcd0dcb4c19b803cf62",
+      "0402eb9998548fa0940bec66"
     ],
     "companies": {
       "ALTEN Maroc": 5,
@@ -3115,7 +3140,7 @@
       "Proton": 3,
       "MongoDB": 2,
       "Twilio": 4,
-      "Stripe": 4,
+      "Stripe": 5,
       "Asana": 3,
       "Discord": 4,
       "Airbnb": 2,
@@ -3134,7 +3159,7 @@
       "kubernetes": 17,
       "cloud engineer": 5,
       "docker": 2,
-      "security": 39,
+      "security": 40,
       "devops engineer": 3,
       "defender": 1,
       "gitlab ci": 3,
@@ -3163,7 +3188,7 @@
       "ATS·Greenhouse·proton": 3,
       "ATS·Greenhouse·mongodb": 2,
       "ATS·Greenhouse·twilio": 4,
-      "ATS·Greenhouse·stripe": 4,
+      "ATS·Greenhouse·stripe": 5,
       "ATS·Greenhouse·asana": 3,
       "ATS·Greenhouse·discord": 4,
       "ATS·Greenhouse·airbnb": 2,
@@ -3171,7 +3196,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 72,
+    "total": 73,
     "prev": {
       "week": "2026-W50",
       "companies": {
