@@ -2978,44 +2978,44 @@
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-16T18:27:13",
+      "last_run": "2026-12-17T00:26:22",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-16T18:27:56",
-      "last_run": "2026-12-16T18:27:56",
+      "last_ok_at": "2026-12-17T00:26:52",
+      "last_run": "2026-12-17T00:26:52",
       "last_error": "",
       "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-16T18:29:34",
+      "last_run": "2026-12-17T00:28:29",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:11:56",
-      "last_run": "2026-12-16T18:31:11",
+      "last_run": "2026-12-17T00:30:06",
       "last_error": "",
       "last_ok_count": 120
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-16T18:31:11",
+      "last_run": "2026-12-17T00:30:06",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-16T18:32:02",
-      "last_run": "2026-12-16T18:32:02",
+      "last_ok_at": "2026-12-17T00:30:54",
+      "last_run": "2026-12-17T00:30:54",
       "last_error": "",
-      "last_ok_count": 1146
+      "last_ok_count": 1145
     }
   },
   "digest": {
