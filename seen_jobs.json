@@ -2663,6 +2663,24 @@
       "score": 100,
       "seen_at": "2026-12-18T18:29:19",
       "key": "manager i engineering runtime security sensor | datadog"
+    },
+    "affdde901341dadd693eecb5": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 70,
+      "seen_at": "2026-12-21T09:47:38",
+      "key": "manager engineering | okta"
+    },
+    "62bbd4585fd18aae8130e7b0": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 85,
+      "seen_at": "2026-12-21T09:47:38",
+      "key": "senior software engineer security | okta"
+    },
+    "a8f3bfa9ce3e9c76d97be183": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 100,
+      "seen_at": "2026-12-21T09:47:38",
+      "key": "staff software engineer security engineering | okta"
     }
   },
   "keys": {
@@ -3021,54 +3039,73 @@
     "ingenieur observabilite dynatrace | afd tech": "43e7126768f98dc232350562",
     "data scientist web security | cloudflare": "97914783b09bff7e5085371d",
     "software engineer application security | cloudflare": "0c39c3afbe431f11bc8afdbc",
-    "manager i engineering runtime security sensor | datadog": "4f3ff1897e5c81a107c22bd9"
+    "manager i engineering runtime security sensor | datadog": "4f3ff1897e5c81a107c22bd9",
+    "manager engineering | okta": "affdde901341dadd693eecb5",
+    "senior software engineer security | okta": "62bbd4585fd18aae8130e7b0",
+    "staff software engineer security engineering | okta": "a8f3bfa9ce3e9c76d97be183"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-21T02:45:08",
+      "last_run": "2026-12-21T09:43:04",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-21T02:45:45",
-      "last_run": "2026-12-21T02:45:45",
+      "last_ok_at": "2026-12-21T09:43:39",
+      "last_run": "2026-12-21T09:43:39",
       "last_error": "",
-      "last_ok_count": 41
+      "last_ok_count": 40
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-21T02:47:23",
+      "last_run": "2026-12-21T09:45:16",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-21T02:49:00",
+      "last_run": "2026-12-21T09:46:53",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-21T02:49:00",
+      "last_run": "2026-12-21T09:46:53",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-21T02:49:48",
-      "last_run": "2026-12-21T02:49:48",
+      "last_ok_at": "2026-12-21T09:47:36",
+      "last_run": "2026-12-21T09:47:36",
       "last_error": "",
-      "last_ok_count": 1138
+      "last_ok_count": 1139
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Manager, Engineering",
+        "company": "Okta",
+        "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
+        "date": "2026-12-21",
+        "location": "Bengaluru",
+        "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Okta’s Workforce Identity Cloud Security Engineering (WISE) group</strong> is looking for an experienced and passionate Manager to lead our Bangalore-based <strong>software engineering </strong>team focused on securing and protecting all of our products &amp; infrastructure. We embrace innovation and pave the way to transform bright ideas into world-class security solutions for large-scale, mission-critical, cloud-based software. The WISE group has a niche skill-set that combines security domain expertise with the ability to design, implement, and support security capabilities within our software products and tools without adding friction to product functionality or performance.</p> <p>&nbsp;</p> <p>This is a high-impact role in a security-centric, fast-paced organization that is poised for massive growth and success. You will act as a liaison between the Security org and the Engineering org to build technical leverage and influence the security roadmap and direction. You will deliver automated security and compliance capabilities for all of Okta’s Workforce Identity products. You will be empowered to propose stimulating new projects for our roadmap and rewarded with projects using emerging technologies. Join us and be part of a company that is changing the cloud computing landscape forever.</p> <p>&nbsp;</p> <p><em>Bring all the passion and dedication along and there’s no telling what you could accomplish!</em></p> <p><strong>The ideal candidate:</strong></p> <ul> <li>Has a track record of leading or managing high-performance software development teams whilst still being technically involved</li> <li>Has product or platform development experience with either SaaS or cloud-based infrastructure services - particularly with AWS, however GCP or Azure experience is also welcome (although not required)</li> <li>Is passionate about automation and leveraging agile software development practices to deliver world-class security and compliance at scale</li> <li>Brings hands-on familiarity with modern AI concepts including AI agents and Retrieval-Augmented Generation (RAG) - and a vision for applying them to solve complex security challenges.</li> <li>Has experience working in a hands-on, small-to-medium sized company environment building great engineering teams from the ground up</li> <li>Has experience working with global teams, particularly those with significant ti",
+        "salary": "",
+        "source": "ATS·Greenhouse·okta",
+        "id": "affdde901341dadd693eecb5",
+        "score": 70,
+        "reasons": [
+          "description: azure + cloud security + cloud security engineer + security engineer"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-18"
   },
   "market": {
@@ -3131,7 +3168,10 @@
       "e35164d60fd9937e9fac3ce1",
       "0d4edb8f0d17b565f5d2d765",
       "aa4f75797069526182bd2436",
-      "a534aae94bd7edd0814d4253"
+      "a534aae94bd7edd0814d4253",
+      "affdde901341dadd693eecb5",
+      "62bbd4585fd18aae8130e7b0",
+      "a8f3bfa9ce3e9c76d97be183"
     ],
     "companies": {
       "AFD.Tech": 1,
@@ -3145,7 +3185,7 @@
       "Cloudflare": 5,
       "GitLab": 1,
       "Datadog": 5,
-      "Okta": 7,
+      "Okta": 10,
       "Proton": 2,
       "MongoDB": 1,
       "Twilio": 2,
@@ -3157,10 +3197,10 @@
       "veepee": 2
     },
     "skills": {
-      "aws": 15,
-      "azure": 15,
-      "cloud": 32,
-      "gcp": 9,
+      "aws": 16,
+      "azure": 16,
+      "cloud": 33,
+      "gcp": 10,
       "azure devops": 2,
       "ci/cd": 13,
       "devops": 11,
@@ -3169,7 +3209,7 @@
       "kubernetes": 13,
       "cloud engineer": 2,
       "devsecops": 2,
-      "security": 31,
+      "security": 34,
       "devops engineer": 2,
       "docker": 2,
       "defender": 1,
@@ -3179,14 +3219,14 @@
       "casb": 1,
       "sase": 2,
       "zero trust": 3,
-      "security engineer": 13,
-      "cloud security": 4,
+      "security engineer": 16,
+      "cloud security": 5,
       "site reliability": 6,
       "sre": 4,
       "security cloud": 1,
       "platform engineer": 4,
       "cloud architect": 1,
-      "cloud security engineer": 1,
+      "cloud security engineer": 2,
       "identity and access management": 2
     },
     "sources": {
@@ -3194,7 +3234,7 @@
       "ATS·Greenhouse·cloudflare": 5,
       "ATS·Greenhouse·gitlab": 1,
       "ATS·Greenhouse·datadog": 5,
-      "ATS·Greenhouse·okta": 7,
+      "ATS·Greenhouse·okta": 10,
       "ATS·Greenhouse·proton": 2,
       "ATS·Greenhouse·mongodb": 1,
       "ATS·Greenhouse·twilio": 2,
@@ -3206,7 +3246,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 58,
+    "total": 61,
     "prev": {
       "week": "2026-W51",
       "companies": {
@@ -3287,7 +3327,7 @@
       "salaries": [],
       "total": 80
     },
-    "prev_reported": false
+    "prev_reported": true
   },
   "contacts": {
     "cloudflare": {
@@ -3355,7 +3395,7 @@
     "okta": {
       "domain": "okta.com",
       "emails": [],
-      "updated_at": "2026-12-01T17:36:44"
+      "updated_at": "2026-12-21T09:47:55"
     },
     "twilio": {
       "domain": "twilio.com",
