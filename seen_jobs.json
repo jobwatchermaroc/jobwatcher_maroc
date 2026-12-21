@@ -2681,6 +2681,48 @@
       "score": 100,
       "seen_at": "2026-12-21T09:47:38",
       "key": "staff software engineer security engineering | okta"
+    },
+    "de6ed51e4025eecc6320ee8b": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "ingenieur mlops h f | raedy"
+    },
+    "c95bdb5bb5ed8d11f1efc71d": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "developpeur python back end h f | raedy"
+    },
+    "62691d936268559a0382afec": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "data engineer gcp h f cdi | raedy"
+    },
+    "e57fc2d4781cea2bc5fe70e7": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "ingenieur devops aws kubernetes h f | raedy"
+    },
+    "800f79bab2ce30ce8b7b0919": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "developpeur java spring angular | alten maroc"
+    },
+    "d7bb5109301ff9f4178ed0d6": {
+      "source": "ATS·Greenhouse·cloudflare",
+      "score": 50,
+      "seen_at": "2026-12-21T19:32:31",
+      "key": "systems reliability engineer sre edge | cloudflare"
+    },
+    "46da77ff8cf35c741f698a35": {
+      "source": "ATS·Greenhouse·datadog",
+      "score": 50,
+      "seen_at": "2026-12-21T19:32:32",
+      "key": "enterprise sales engineer tola | datadog"
     }
   },
   "keys": {
@@ -2875,7 +2917,7 @@
     "systems engineer browser isolation | cloudflare": "8041dcebdfc6a9108e02b376",
     "software engineer l2 messaging channels team | twilio": "acd0e4d8782e76deb649ab07",
     "chef de projet f h | sofrecom maroc": "f82e9c85377d0bbda17fe8e8",
-    "developpeur java spring angular | alten maroc": "c9441f84b9d4f4dbedf72d45",
+    "developpeur java spring angular | alten maroc": "800f79bab2ce30ce8b7b0919",
     "senior systems engineer browser isolation | cloudflare": "fc2259469f738b6b2b35589b",
     "enterprise security sales specialist | datadog": "9992da8d790d8a44278e2f86",
     "senior software engineer query execution | mongodb": "4deb3ec7929609a245a28d73",
@@ -3042,71 +3084,61 @@
     "manager i engineering runtime security sensor | datadog": "4f3ff1897e5c81a107c22bd9",
     "manager engineering | okta": "affdde901341dadd693eecb5",
     "senior software engineer security | okta": "62bbd4585fd18aae8130e7b0",
-    "staff software engineer security engineering | okta": "a8f3bfa9ce3e9c76d97be183"
+    "staff software engineer security engineering | okta": "a8f3bfa9ce3e9c76d97be183",
+    "ingenieur mlops h f | raedy": "de6ed51e4025eecc6320ee8b",
+    "developpeur python back end h f | raedy": "c95bdb5bb5ed8d11f1efc71d",
+    "data engineer gcp h f cdi | raedy": "62691d936268559a0382afec",
+    "ingenieur devops aws kubernetes h f | raedy": "e57fc2d4781cea2bc5fe70e7",
+    "systems reliability engineer sre edge | cloudflare": "d7bb5109301ff9f4178ed0d6",
+    "enterprise sales engineer tola | datadog": "46da77ff8cf35c741f698a35"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-21T09:43:04",
+      "last_run": "2026-12-21T19:27:51",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-21T09:43:39",
-      "last_run": "2026-12-21T09:43:39",
+      "last_ok_at": "2026-12-21T19:28:28",
+      "last_run": "2026-12-21T19:28:28",
       "last_error": "",
-      "last_ok_count": 40
+      "last_ok_count": 39
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-21T09:45:16",
+      "last_run": "2026-12-21T19:30:06",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-21T09:46:53",
+      "last_run": "2026-12-21T19:31:44",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-21T09:46:53",
+      "last_run": "2026-12-21T19:31:44",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-21T09:47:36",
-      "last_run": "2026-12-21T09:47:36",
+      "last_ok_at": "2026-12-21T19:32:31",
+      "last_run": "2026-12-21T19:32:31",
       "last_error": "",
-      "last_ok_count": 1139
+      "last_ok_count": 1138
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Manager, Engineering",
-        "company": "Okta",
-        "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
-        "date": "2026-12-21",
-        "location": "Bengaluru",
-        "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Okta’s Workforce Identity Cloud Security Engineering (WISE) group</strong> is looking for an experienced and passionate Manager to lead our Bangalore-based <strong>software engineering </strong>team focused on securing and protecting all of our products &amp; infrastructure. We embrace innovation and pave the way to transform bright ideas into world-class security solutions for large-scale, mission-critical, cloud-based software. The WISE group has a niche skill-set that combines security domain expertise with the ability to design, implement, and support security capabilities within our software products and tools without adding friction to product functionality or performance.</p> <p>&nbsp;</p> <p>This is a high-impact role in a security-centric, fast-paced organization that is poised for massive growth and success. You will act as a liaison between the Security org and the Engineering org to build technical leverage and influence the security roadmap and direction. You will deliver automated security and compliance capabilities for all of Okta’s Workforce Identity products. You will be empowered to propose stimulating new projects for our roadmap and rewarded with projects using emerging technologies. Join us and be part of a company that is changing the cloud computing landscape forever.</p> <p>&nbsp;</p> <p><em>Bring all the passion and dedication along and there’s no telling what you could accomplish!</em></p> <p><strong>The ideal candidate:</strong></p> <ul> <li>Has a track record of leading or managing high-performance software development teams whilst still being technically involved</li> <li>Has product or platform development experience with either SaaS or cloud-based infrastructure services - particularly with AWS, however GCP or Azure experience is also welcome (although not required)</li> <li>Is passionate about automation and leveraging agile software development practices to deliver world-class security and compliance at scale</li> <li>Brings hands-on familiarity with modern AI concepts including AI agents and Retrieval-Augmented Generation (RAG) - and a vision for applying them to solve complex security challenges.</li> <li>Has experience working in a hands-on, small-to-medium sized company environment building great engineering teams from the ground up</li> <li>Has experience working with global teams, particularly those with significant ti",
-        "salary": "",
-        "source": "ATS·Greenhouse·okta",
-        "id": "affdde901341dadd693eecb5",
-        "score": 70,
-        "reasons": [
-          "description: azure + cloud security + cloud security engineer + security engineer"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-18"
+    "buffer": [],
+    "last_sent_date": "2026-12-21"
   },
   "market": {
     "week": "2026-W52",
@@ -3171,20 +3203,27 @@
       "a534aae94bd7edd0814d4253",
       "affdde901341dadd693eecb5",
       "62bbd4585fd18aae8130e7b0",
-      "a8f3bfa9ce3e9c76d97be183"
+      "a8f3bfa9ce3e9c76d97be183",
+      "de6ed51e4025eecc6320ee8b",
+      "c95bdb5bb5ed8d11f1efc71d",
+      "62691d936268559a0382afec",
+      "e57fc2d4781cea2bc5fe70e7",
+      "800f79bab2ce30ce8b7b0919",
+      "d7bb5109301ff9f4178ed0d6",
+      "46da77ff8cf35c741f698a35"
     ],
     "companies": {
       "AFD.Tech": 1,
       "CGI Technologies et Solutions Maroc": 2,
       "Sofrecom Maroc": 6,
-      "ALTEN Maroc": 4,
-      "Raedy": 1,
+      "ALTEN Maroc": 5,
+      "Raedy": 5,
       "DXC - CDG": 5,
       "Groupe Label'Vie - Carrefour": 1,
       "Hyundai (Global Engines)": 1,
-      "Cloudflare": 5,
+      "Cloudflare": 6,
       "GitLab": 1,
-      "Datadog": 5,
+      "Datadog": 6,
       "Okta": 10,
       "Proton": 2,
       "MongoDB": 1,
@@ -3197,32 +3236,32 @@
       "veepee": 2
     },
     "skills": {
-      "aws": 16,
-      "azure": 16,
-      "cloud": 33,
-      "gcp": 10,
+      "aws": 19,
+      "azure": 19,
+      "cloud": 37,
+      "gcp": 13,
       "azure devops": 2,
-      "ci/cd": 13,
-      "devops": 11,
+      "ci/cd": 15,
+      "devops": 12,
       "gitlab ci": 3,
       "entra id": 1,
-      "kubernetes": 13,
+      "kubernetes": 16,
       "cloud engineer": 2,
       "devsecops": 2,
-      "security": 34,
+      "security": 35,
       "devops engineer": 2,
-      "docker": 2,
+      "docker": 3,
       "defender": 1,
-      "terraform": 10,
+      "terraform": 12,
       "iam": 5,
-      "infrastructure as code": 5,
+      "infrastructure as code": 6,
       "casb": 1,
       "sase": 2,
       "zero trust": 3,
       "security engineer": 16,
       "cloud security": 5,
       "site reliability": 6,
-      "sre": 4,
+      "sre": 5,
       "security cloud": 1,
       "platform engineer": 4,
       "cloud architect": 1,
@@ -3230,10 +3269,10 @@
       "identity and access management": 2
     },
     "sources": {
-      "Rekrute": 21,
-      "ATS·Greenhouse·cloudflare": 5,
+      "Rekrute": 26,
+      "ATS·Greenhouse·cloudflare": 6,
       "ATS·Greenhouse·gitlab": 1,
-      "ATS·Greenhouse·datadog": 5,
+      "ATS·Greenhouse·datadog": 6,
       "ATS·Greenhouse·okta": 10,
       "ATS·Greenhouse·proton": 2,
       "ATS·Greenhouse·mongodb": 1,
@@ -3246,7 +3285,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 61,
+    "total": 68,
     "prev": {
       "week": "2026-W51",
       "companies": {
@@ -3466,6 +3505,11 @@
       "domain": "airbnb.com",
       "emails": [],
       "updated_at": "2026-12-12T10:12:59"
+    },
+    "raedy": {
+      "domain": "raedy.com",
+      "emails": [],
+      "updated_at": "2026-12-21T19:32:48"
     }
   }
 }
