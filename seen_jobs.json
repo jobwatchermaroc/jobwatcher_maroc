@@ -2741,6 +2741,24 @@
       "score": 50,
       "seen_at": "2026-12-22T21:04:18",
       "key": "developpeur node js nestjs h f | raedy"
+    },
+    "a58ce925990886d6ee67d8a1": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-23T14:52:54",
+      "key": "cloud et devops engineer h f | capgemini"
+    },
+    "fe6862d9b01a5eb314404561": {
+      "source": "ATS·Greenhouse·okta",
+      "score": 50,
+      "seen_at": "2026-12-23T14:52:56",
+      "key": "senior solutions engineer okta | okta"
+    },
+    "3a5a7ce5193b0e60ed923b77": {
+      "source": "ATS·Greenhouse·mongodb",
+      "score": 70,
+      "seen_at": "2026-12-23T14:52:57",
+      "key": "associate technical services engineer cloud | mongodb"
     }
   },
   "keys": {
@@ -3111,54 +3129,89 @@
     "enterprise sales engineer tola | datadog": "46da77ff8cf35c741f698a35",
     "director site reliability engineering | mongodb": "535d22b8b9d63ef65b778239",
     "ingenieur systemes windows n3 h f | raedy": "8b407b7e58ce5766b15e08d9",
-    "developpeur node js nestjs h f | raedy": "5a6e3c33cd08dd9721998ca8"
+    "developpeur node js nestjs h f | raedy": "5a6e3c33cd08dd9721998ca8",
+    "cloud et devops engineer h f | capgemini": "a58ce925990886d6ee67d8a1",
+    "senior solutions engineer okta | okta": "fe6862d9b01a5eb314404561",
+    "associate technical services engineer cloud | mongodb": "3a5a7ce5193b0e60ed923b77"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-23T07:03:09",
+      "last_run": "2026-12-23T14:48:08",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-23T07:03:44",
-      "last_run": "2026-12-23T07:03:44",
+      "last_ok_at": "2026-12-23T14:48:48",
+      "last_run": "2026-12-23T14:48:48",
       "last_error": "",
       "last_ok_count": 42
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-23T07:05:22",
+      "last_run": "2026-12-23T14:50:27",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-23T07:06:59",
+      "last_run": "2026-12-23T14:52:05",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-23T07:06:59",
+      "last_run": "2026-12-23T14:52:05",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-23T07:07:45",
-      "last_run": "2026-12-23T07:07:45",
+      "last_ok_at": "2026-12-23T14:52:54",
+      "last_run": "2026-12-23T14:52:54",
       "last_error": "",
-      "last_ok_count": 1141
+      "last_ok_count": 1142
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Senior Solutions Engineer, Okta",
+        "company": "Okta",
+        "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
+        "date": "2026-12-23",
+        "location": "US Remote East Coast",
+        "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p data-path-to-node=\"0\"><strong data-path-to-node=\"0\" data-index-in-node=\"0\">Pipeline / Talent Sourcing Notice:</strong> <em data-path-to-node=\"0\" data-index-in-node=\"35\">Please note that this is a proactive talent pipeline requisition for upcoming Solutions Engineering headcount opening in the new year (2027). By applying, you will be prioritized for early evaluation and interview scheduling as roles officially open.</em></p> <h3 data-path-to-node=\"2\">The Solutions Engineering Team</h3> <p data-path-to-node=\"3\">At Okta, Solutions Engineers are trusted advisors involved in every stage of our enterprise customers’ digital transformation. Dedicated to the core <strong data-path-to-node=\"3\" data-index-in-node=\"149\">Okta</strong> platform, we are looking for strategic, consultative teammates who can build and deliver high-impact architectural presentations and customized product demonstrations to educate Okta’s largest customers—from enterprise architects and IAM engineers to C-level executives (CIOs, CISOs, CTOs)—on best practices during their cloud identity and security journey.</p> <p data-path-to-node=\"4\">Okta’s Strategic Solutions Engineers deeply empathize with complex enterprise challenges, quickly uncovering true technical and business requirements through strategic discovery while architecting comprehensive solutions across Okta's identity security fabric. Our team combines deep technical acumen with sharp executive business insight, advising flagship accounts on the measurable value and risk reduction they gain by standardizing on Okta.</p> <h3 data-path-to-node=\"5\">The Strategic Solutions Engineer Opportunity</h3> <p id=\"p-rc_e4328d767343fc1a-55\" data-path-to-node=\"6\">Reporting to the Regional Director / Senior Manager of Strategic Solution Engineering, the <strong data-path-to-node=\"6\" data-index-in-node=\"91\">Strategic Solutions Engineer (Okta)</strong> acts as a senior technical strategist and business consultant for Okta’s named enterprise and strategic accounts. <span class=\"citation-114 citation-end-114\">With a passion for workforce identity, privileged access, governance, and AI agent security, and an advanced ability to architect, position, and demonstrate enterprise-scale Okta solutions across complex, multi-threaded sales cycles, you will partner closely with Strategic Account Executives to drive technical wins and achieve quarterly and annual revenue ",
+        "salary": "",
+        "source": "ATS·Greenhouse·okta",
+        "id": "fe6862d9b01a5eb314404561",
+        "score": 50,
+        "reasons": [
+          "description: iam"
+        ]
+      },
+      {
+        "title": "Associate Technical Services Engineer, Cloud",
+        "company": "MongoDB",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
+        "date": "2026-12-23",
+        "location": "Gurugram",
+        "description": "<p>MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. Technical Service Engineers are experts in the entire MongoDB ecosystem - database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a service), or Cloud Manager (which helps customers with automation, backup and monitoring of their MongoDB systems). Our engineers combine their MongoDB expertise with passion, initiative, teamwork and a great sense of humor to help our customers to be successful with MongoDB.</p> <p>We are looking to speak to candidates who are based in Gurugram for our hybrid working model.</p> <p>The role offers multiple fixed shift and workweek options, with schedules varying between Monday–Friday, Tuesday–Saturday, and Sunday–Thursday, across 9 AM–5 PM and 2 PM–10 PM shifts.</p> <h3>Cool things you’ll do</h3> <p>You'll be working alongside our largest customers, solving their complex challenges - resolving questions on architecture, performance, recovery, security, and everything in between via cases and chats. You'll be an expert resource on best practices in running MongoDB at scale, whatever that scale may be. You'll be an advocate for customers' needs - interfacing with our product management and development teams on their behalf. And you'll contribute to internal projects, including software development of support tools for performance, benchmarking, and diagnostics.</p> <h3>What you need</h3> <p>We consider all candidates with an eye for those who are self taught, curious, and multi-faceted.. You should also have:</p> <ul> <li>3- 5 years of relevant experience, technical customer service experience preferred</li> <li>Excellent communication skills, both written and verbal</li> <li>Good knowledge of operating systems (Linux preferred)</li> <li>Understanding of basic network protocols (DNS, TCP/IP, TLS/SSL)&nbsp;</li> <li>Fundamental computing concepts (Memory, CPU, IOPS management)</li> <li>Desire and ability to rapidly learn a wide variety of new technical skills</li> <li>Strong teamwork: willingness and ability to get help from team members when required, and the good judgment to know when to seek help</li> <li>Open to work on shifted weekdays (Tuesday-Saturday or Sunday-Thursday)</li> </ul> <h3>The ideal candidates should have strong technical experience in one (or more) of the following areas</h3> <ul> <li>Systems administration</li> <li>Distributed systems</li> <li>Network Administration</li> <li>Database architecture and administration</li> <li>Application Architecture</li> <li>Data architecture and design</li> <li>Performance tuning and benchmarking</li> <li>Extra bonus points if you have experience in one or more of Java, Python, Ruby, C, C++, C#, Javascript, node.js, Go, PHP, or Perl</li> </ul> <p>If you have an operations background, we prefer experienc",
+        "salary": "",
+        "source": "ATS·Greenhouse·mongodb",
+        "id": "3a5a7ce5193b0e60ed923b77",
+        "score": 70,
+        "reasons": [
+          "cloud",
+          "description: cloud + security"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-22"
   },
   "market": {
@@ -3238,7 +3291,11 @@
       "0d9fb3573c0c8f5bf47304ae",
       "8b407b7e58ce5766b15e08d9",
       "5a6e3c33cd08dd9721998ca8",
-      "f0f0a17f2e39817d1d6cfe54"
+      "f0f0a17f2e39817d1d6cfe54",
+      "a58ce925990886d6ee67d8a1",
+      "fe6862d9b01a5eb314404561",
+      "3a5a7ce5193b0e60ed923b77",
+      "3a75a1d2adb79aaf547a6724"
     ],
     "companies": {
       "AFD.Tech": 1,
@@ -3252,36 +3309,37 @@
       "Cloudflare": 6,
       "GitLab": 1,
       "Datadog": 7,
-      "Okta": 10,
+      "Okta": 11,
       "Proton": 2,
-      "MongoDB": 2,
+      "MongoDB": 4,
       "Twilio": 4,
       "Stripe": 2,
       "Asana": 4,
       "Discord": 3,
       "Airbnb": 2,
       "Duolingo": 2,
-      "veepee": 2
+      "veepee": 2,
+      "Capgemini": 1
     },
     "skills": {
-      "aws": 22,
-      "azure": 23,
-      "cloud": 40,
+      "aws": 23,
+      "azure": 24,
+      "cloud": 44,
       "gcp": 14,
-      "azure devops": 2,
+      "azure devops": 3,
       "ci/cd": 15,
-      "devops": 12,
+      "devops": 13,
       "gitlab ci": 3,
       "entra id": 1,
       "kubernetes": 18,
       "cloud engineer": 2,
       "devsecops": 2,
-      "security": 38,
-      "devops engineer": 2,
+      "security": 41,
+      "devops engineer": 3,
       "docker": 3,
       "defender": 2,
       "terraform": 13,
-      "iam": 5,
+      "iam": 6,
       "infrastructure as code": 7,
       "casb": 1,
       "sase": 2,
@@ -3297,13 +3355,13 @@
       "identity and access management": 2
     },
     "sources": {
-      "Rekrute": 28,
+      "Rekrute": 29,
       "ATS·Greenhouse·cloudflare": 6,
       "ATS·Greenhouse·gitlab": 1,
       "ATS·Greenhouse·datadog": 7,
-      "ATS·Greenhouse·okta": 10,
+      "ATS·Greenhouse·okta": 11,
       "ATS·Greenhouse·proton": 2,
-      "ATS·Greenhouse·mongodb": 2,
+      "ATS·Greenhouse·mongodb": 4,
       "ATS·Greenhouse·twilio": 4,
       "ATS·Greenhouse·stripe": 2,
       "ATS·Greenhouse·asana": 4,
@@ -3313,7 +3371,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 75,
+    "total": 79,
     "prev": {
       "week": "2026-W51",
       "companies": {
@@ -3457,7 +3515,7 @@
     "capgemini": {
       "domain": "capgemini.com",
       "emails": [],
-      "updated_at": "2026-10-01T19:04:00"
+      "updated_at": "2026-12-23T14:53:14"
     },
     "okta": {
       "domain": "okta.com",
