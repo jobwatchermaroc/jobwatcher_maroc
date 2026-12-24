@@ -2759,6 +2759,12 @@
       "score": 70,
       "seen_at": "2026-12-23T14:52:57",
       "key": "associate technical services engineer cloud | mongodb"
+    },
+    "8d30c7d5551d62f4ed19bccc": {
+      "source": "ATS·Greenhouse·mongodb",
+      "score": 70,
+      "seen_at": "2026-12-24T00:25:31",
+      "key": "associate technical services engineer | mongodb"
     }
   },
   "keys": {
@@ -3132,54 +3138,71 @@
     "developpeur node js nestjs h f | raedy": "5a6e3c33cd08dd9721998ca8",
     "cloud et devops engineer h f | capgemini": "a58ce925990886d6ee67d8a1",
     "senior solutions engineer okta | okta": "fe6862d9b01a5eb314404561",
-    "associate technical services engineer cloud | mongodb": "3a5a7ce5193b0e60ed923b77"
+    "associate technical services engineer cloud | mongodb": "3a5a7ce5193b0e60ed923b77",
+    "associate technical services engineer | mongodb": "8d30c7d5551d62f4ed19bccc"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-23T20:14:15",
+      "last_run": "2026-12-24T00:20:36",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-23T20:14:57",
-      "last_run": "2026-12-23T20:14:57",
+      "last_ok_at": "2026-12-24T00:21:26",
+      "last_run": "2026-12-24T00:21:26",
       "last_error": "",
       "last_ok_count": 42
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-23T20:16:34",
+      "last_run": "2026-12-24T00:23:03",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-23T20:17:15",
+      "last_run": "2026-12-24T00:24:41",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-23T20:17:15",
+      "last_run": "2026-12-24T00:24:41",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-23T20:18:03",
-      "last_run": "2026-12-23T20:18:03",
+      "last_ok_at": "2026-12-24T00:25:28",
+      "last_run": "2026-12-24T00:25:28",
       "last_error": "",
       "last_ok_count": 1142
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Associate Technical Services Engineer",
+        "company": "MongoDB",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8474124",
+        "date": "2026-12-23",
+        "location": "Vancouver",
+        "description": "<h3>Associate Technical Services Engineer – Cloud</h3> <p>MongoDB Technical Services Engineers combine technical expertise, structured problem-solving, and exceptional customer service to help customers build and operate reliable, scalable, and secure MongoDB applications and deployments.</p> <p>The Cloud Technical Services team supports MongoDB Atlas, our fully managed, multi-cloud database platform available across Amazon Web Services (AWS), Microsoft Azure, and Google Cloud. Engineers work directly with customers to understand complex technical challenges, identify root causes, and provide practical solutions across cloud infrastructure, database operations, networking, security, and performance.</p> <p>We are looking for highly technical, insatiably curious, and adaptable engineers who enjoy understanding how cloud-native applications and distributed systems are designed, deployed, and operated. Success in this role requires sound judgment, strong analytical skills, clear communication, initiative, collaboration, and a genuine desire to help others.</p> <h3>Location and working model</h3> <p>This role is based in Vancouver, British Columbia, and is a weekday-based position, providing customer support coverage Monday through Friday.</p> <p>Office location: 885 West Georgia Street, 20th Floor, Vancouver, BC, V6C 3E8, Canada</p> <h3>Cool things you’ll do</h3> <p>You'll work alongside our customers to solve complex technical challenges related to MongoDB Atlas, including cloud infrastructure, database connectivity, networking, authentication, security, performance, scalability, backup, and disaster recovery.</p> <p>You'll investigate and resolve technical issues through systematic troubleshooting, research, issue reproduction, log analysis, performance metrics, and industry-standard and internally developed diagnostic tools. You'll support customers through technical support cases, live chats, and calls, taking ownership of issues and driving them toward resolution.</p> <p>You'll provide guidance on best practices for deploying, configuring, securing, and operating MongoDB Atlas at scale. You'll collaborate with experienced Technical Services Engineers, Product Management, and Engineering teams to resolve complex technical issues and advocate for customers' needs.</p> <p>You'll also contribute to internal projects, knowledge base articles, technical documentation, diagnostic tools, and continuous improvement initiatives while expanding your expertise across the MongoDB ecosystem and emerging cloud technologies.</p> <h3>What you need</h3> <p>You should have 4+ years of relevant experience. We consider all candidates with an eye for those who are self-taught, insatiably curious, and multi-faceted, with strong technical aptitude and a passion for cloud technologies.</p> <h3>The ideal candidates should have strong technical experience in one (or more) of the following areas</h3> <ul> <li>Cloud computing and infrastructure: AWS, Microsoft Azure, or Go",
+        "salary": "",
+        "source": "ATS·Greenhouse·mongodb",
+        "id": "8d30c7d5551d62f4ed19bccc",
+        "score": 70,
+        "reasons": [
+          "description: azure + cloud engineer"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-23"
   },
   "market": {
@@ -3263,7 +3286,8 @@
       "a58ce925990886d6ee67d8a1",
       "fe6862d9b01a5eb314404561",
       "3a5a7ce5193b0e60ed923b77",
-      "3a75a1d2adb79aaf547a6724"
+      "3a75a1d2adb79aaf547a6724",
+      "8d30c7d5551d62f4ed19bccc"
     ],
     "companies": {
       "AFD.Tech": 1,
@@ -3279,7 +3303,7 @@
       "Datadog": 7,
       "Okta": 11,
       "Proton": 2,
-      "MongoDB": 4,
+      "MongoDB": 5,
       "Twilio": 4,
       "Stripe": 2,
       "Asana": 4,
@@ -3290,9 +3314,9 @@
       "Capgemini": 1
     },
     "skills": {
-      "aws": 23,
-      "azure": 24,
-      "cloud": 44,
+      "aws": 24,
+      "azure": 25,
+      "cloud": 45,
       "gcp": 14,
       "azure devops": 3,
       "ci/cd": 15,
@@ -3300,9 +3324,9 @@
       "gitlab ci": 3,
       "entra id": 1,
       "kubernetes": 18,
-      "cloud engineer": 2,
+      "cloud engineer": 3,
       "devsecops": 2,
-      "security": 41,
+      "security": 42,
       "devops engineer": 3,
       "docker": 3,
       "defender": 2,
@@ -3329,7 +3353,7 @@
       "ATS·Greenhouse·datadog": 7,
       "ATS·Greenhouse·okta": 11,
       "ATS·Greenhouse·proton": 2,
-      "ATS·Greenhouse·mongodb": 4,
+      "ATS·Greenhouse·mongodb": 5,
       "ATS·Greenhouse·twilio": 4,
       "ATS·Greenhouse·stripe": 2,
       "ATS·Greenhouse·asana": 4,
@@ -3339,7 +3363,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 79,
+    "total": 80,
     "prev": {
       "week": "2026-W51",
       "companies": {
