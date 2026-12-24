@@ -2765,6 +2765,24 @@
       "score": 70,
       "seen_at": "2026-12-24T00:25:31",
       "key": "associate technical services engineer | mongodb"
+    },
+    "b4f3664cad0ad71dd7a248e1": {
+      "source": "Rekrute",
+      "score": 50,
+      "seen_at": "2026-12-24T14:13:15",
+      "key": "chef de division systemes reseaux et securite | fmps fondation marocaine du prescolaire"
+    },
+    "1640902b15ca111c68235e7d": {
+      "source": "Rekrute",
+      "score": 75,
+      "seen_at": "2026-12-24T14:13:15",
+      "key": "architecte solution si h f | raedy"
+    },
+    "ddc425932eddeb6c3307ae8a": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-24T14:13:15",
+      "key": "developpeur net c azure h f | raedy"
     }
   },
   "keys": {
@@ -3139,48 +3157,51 @@
     "cloud et devops engineer h f | capgemini": "a58ce925990886d6ee67d8a1",
     "senior solutions engineer okta | okta": "fe6862d9b01a5eb314404561",
     "associate technical services engineer cloud | mongodb": "3a5a7ce5193b0e60ed923b77",
-    "associate technical services engineer | mongodb": "8d30c7d5551d62f4ed19bccc"
+    "associate technical services engineer | mongodb": "8d30c7d5551d62f4ed19bccc",
+    "chef de division systemes reseaux et securite | fmps fondation marocaine du prescolaire": "b4f3664cad0ad71dd7a248e1",
+    "architecte solution si h f | raedy": "1640902b15ca111c68235e7d",
+    "developpeur net c azure h f | raedy": "ddc425932eddeb6c3307ae8a"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-24T06:23:51",
+      "last_run": "2026-12-24T14:08:16",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-24T06:24:32",
-      "last_run": "2026-12-24T06:24:32",
+      "last_ok_at": "2026-12-24T14:08:55",
+      "last_run": "2026-12-24T14:08:55",
       "last_error": "",
       "last_ok_count": 42
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-24T06:26:09",
+      "last_run": "2026-12-24T14:10:32",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-24T06:26:45",
+      "last_run": "2026-12-24T14:12:09",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-24T06:26:45",
+      "last_run": "2026-12-24T14:12:09",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-24T06:27:35",
-      "last_run": "2026-12-24T06:27:35",
+      "last_ok_at": "2026-12-24T14:13:15",
+      "last_run": "2026-12-24T14:13:15",
       "last_error": "",
       "last_ok_count": 1142
     }
@@ -3200,6 +3221,36 @@
         "score": 70,
         "reasons": [
           "description: azure + cloud engineer"
+        ]
+      },
+      {
+        "title": "Chef de division Systèmes, Réseaux et Sécurité",
+        "company": "FMPS - Fondation Marocaine du Préscolaire",
+        "url": "https://www.rekrute.com/offre-emploi-chef-de-division-systemes-reseaux-et-securite-recrutement-fmps---fondation-marocaine-du-prescolaire-rabat-189944.html",
+        "date": "24/12/2026",
+        "location": "Rabat (Maroc)",
+        "description": "les « savoirs » : - réseaux : tcp/ip, dns, dhcp, vlan, lacp, routage bgp/ospf, vpn ipsec/wireguard, agrégation multi-wan, segmentation, réseaux datacenter redondants, voip/sip ; - systèmes : linux (debian et distributions équivalentes), windows server/active directory ; sql serveur ; mysql ; maria db ; postgres ou équivalent ; - virtualisation et haute disponibilité (proxmox ve/kvm/lxc, vmware vsphere ou équivalents) ; - stockage zfs/ceph et sauvegarde (proxmox backup server ou équivalent) ; - cloud privé et infrastructures hyperconvergées ; conteneurs (docker, kubernetes), automatisation et ci/cd ; infrastructures d'ia (serveurs gpu, inférence locale de modèles) ; - connaissance des clouds publics (ovhcloud, aws, azure ) pour les besoins hybrides. - sécurité : pare-feu nouvelle génération (pfsense, fortigate ou équivalents), ids/ips, vpn, waf, durcissement linux/windows, veille cve et gestion des vulnérabilités siem, contrôle des accès ; iso/iec 27001 et loi 09-08 ; - pilotage de projets it, documentation, gestion des changements, des incidents et des sla ; jira, ms project, confluence ou outils équivalents ; - technologies et écosystèmes open source : systèmes d’exploitation, virtualisation, hyperconvergence, stockage, sauvegarde, supervision, cybersécurité, automatisation, conteneurisation, cloud privé et solutions d’intelligence artificielle auto-hébergées. les « savoir-faire » : - gouvernance it : stratégie et feuille de route d'infrastructure, gestion des services, tableaux de bord et indicateurs, coordination des prestataires ; - gestion des risques techniques et de sécurité (iso/iec 27005, ebios rm) : analyse d'impact, vulnérabilités, plans de remédiation, maîtrise des changements ; - élaboration et tests des pca/pra (iso 22301) : rpo/rto, sauvegarde 3-2-1-1-0, réplication, restauration, basculement et retour arrière ; - analyse et optimisation des performances réseau et systèmes (supervision zabbix, prometheus/grafana ou équivalents) ; pilotage des audits de sécurité, durcissement, traitement des cve et validation des correctifs ; - architecture datacenter et multisite : clusters ha, hyperconvergence ceph/zfs, san fibre channel/iscsi, nas, multipath, réseaux redondants, sauvegarde et réplication hors site ; - expertise dans l’audit, l’évaluation, la conception, l’intégration, le déploiement, la migration, la sécurisation et l’administration des solutions open source en environnement de production, ainsi que dans la mise en œuvre d’alternatives aux solutions propriétaires ; - gestion des licences et souscriptions (microsoft, virtualisation, sécurité, open source), optimisation des coûts et du tco. les « savoir-faire » comportementaux : - leadership avéré avec une capacité à motiver et à diriger des équipes ; - organisation et travail méthodique ; - réactivité et proactivité.",
+        "source": "Rekrute",
+        "offer_id": "189944",
+        "id": "b4f3664cad0ad71dd7a248e1",
+        "score": 50,
+        "reasons": [
+          "description: azure"
+        ]
+      },
+      {
+        "title": "Architecte Solution / SI (H/F)",
+        "company": "Raedy",
+        "url": "https://www.rekrute.com/offre-emploi-architecte-solution-si-hf-recrutement-raedy-paris-189952.html",
+        "date": "24/12/2026",
+        "location": "Paris (France)",
+        "description": "vous avez au moins 8 ans d'expérience en informatique, dont 3 ans en architecture de solutions ou de si. compétences requises • architecture de services, n-tiers et microservices • conception d'api : design, règles, sécurité, api management • gestion des identités et des accès (iam) • au moins un cloud public : aws, azure ou google cloud • cadre d'architecture d'entreprise (togaf ou équivalent) et urbanisation du si compétences appréciées • certification cloud ( azure solutions architect, aws solutions architect) • architecture data ou plateformes ia • connaissance d'un métier de la banque, de l'assurance ou de l'édition",
+        "source": "Rekrute",
+        "offer_id": "189952",
+        "id": "1640902b15ca111c68235e7d",
+        "score": 75,
+        "reasons": [
+          "description: azure + iam"
         ]
       }
     ],
@@ -3287,14 +3338,17 @@
       "fe6862d9b01a5eb314404561",
       "3a5a7ce5193b0e60ed923b77",
       "3a75a1d2adb79aaf547a6724",
-      "8d30c7d5551d62f4ed19bccc"
+      "8d30c7d5551d62f4ed19bccc",
+      "b4f3664cad0ad71dd7a248e1",
+      "1640902b15ca111c68235e7d",
+      "ddc425932eddeb6c3307ae8a"
     ],
     "companies": {
       "AFD.Tech": 1,
       "CGI Technologies et Solutions Maroc": 2,
       "Sofrecom Maroc": 6,
       "ALTEN Maroc": 5,
-      "Raedy": 7,
+      "Raedy": 9,
       "DXC - CDG": 5,
       "Groupe Label'Vie - Carrefour": 1,
       "Hyundai (Global Engines)": 1,
@@ -3311,27 +3365,28 @@
       "Airbnb": 2,
       "Duolingo": 2,
       "veepee": 2,
-      "Capgemini": 1
+      "Capgemini": 1,
+      "FMPS - Fondation Marocaine du Préscolaire": 1
     },
     "skills": {
-      "aws": 24,
-      "azure": 25,
-      "cloud": 45,
+      "aws": 26,
+      "azure": 28,
+      "cloud": 47,
       "gcp": 14,
       "azure devops": 3,
-      "ci/cd": 15,
+      "ci/cd": 16,
       "devops": 13,
       "gitlab ci": 3,
-      "entra id": 1,
-      "kubernetes": 18,
+      "entra id": 2,
+      "kubernetes": 19,
       "cloud engineer": 3,
       "devsecops": 2,
       "security": 42,
       "devops engineer": 3,
-      "docker": 3,
+      "docker": 4,
       "defender": 2,
-      "terraform": 13,
-      "iam": 6,
+      "terraform": 14,
+      "iam": 7,
       "infrastructure as code": 7,
       "casb": 1,
       "sase": 2,
@@ -3347,7 +3402,7 @@
       "identity and access management": 2
     },
     "sources": {
-      "Rekrute": 29,
+      "Rekrute": 32,
       "ATS·Greenhouse·cloudflare": 6,
       "ATS·Greenhouse·gitlab": 1,
       "ATS·Greenhouse·datadog": 7,
@@ -3363,7 +3418,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 80,
+    "total": 83,
     "prev": {
       "week": "2026-W51",
       "companies": {
