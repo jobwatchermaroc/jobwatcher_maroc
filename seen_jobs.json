@@ -3166,95 +3166,49 @@
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-24T14:08:16",
+      "last_run": "2026-12-24T19:56:24",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-24T14:08:55",
-      "last_run": "2026-12-24T14:08:55",
+      "last_ok_at": "2026-12-24T19:56:59",
+      "last_run": "2026-12-24T19:56:59",
       "last_error": "",
       "last_ok_count": 42
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-24T14:10:32",
+      "last_run": "2026-12-24T19:58:36",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-24T14:12:09",
+      "last_run": "2026-12-24T19:59:15",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-24T14:12:09",
+      "last_run": "2026-12-24T19:59:15",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-24T14:13:15",
-      "last_run": "2026-12-24T14:13:15",
+      "last_ok_at": "2026-12-24T19:59:59",
+      "last_run": "2026-12-24T19:59:59",
       "last_error": "",
       "last_ok_count": 1142
     }
   },
   "digest": {
-    "buffer": [
-      {
-        "title": "Associate Technical Services Engineer",
-        "company": "MongoDB",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8474124",
-        "date": "2026-12-23",
-        "location": "Vancouver",
-        "description": "<h3>Associate Technical Services Engineer – Cloud</h3> <p>MongoDB Technical Services Engineers combine technical expertise, structured problem-solving, and exceptional customer service to help customers build and operate reliable, scalable, and secure MongoDB applications and deployments.</p> <p>The Cloud Technical Services team supports MongoDB Atlas, our fully managed, multi-cloud database platform available across Amazon Web Services (AWS), Microsoft Azure, and Google Cloud. Engineers work directly with customers to understand complex technical challenges, identify root causes, and provide practical solutions across cloud infrastructure, database operations, networking, security, and performance.</p> <p>We are looking for highly technical, insatiably curious, and adaptable engineers who enjoy understanding how cloud-native applications and distributed systems are designed, deployed, and operated. Success in this role requires sound judgment, strong analytical skills, clear communication, initiative, collaboration, and a genuine desire to help others.</p> <h3>Location and working model</h3> <p>This role is based in Vancouver, British Columbia, and is a weekday-based position, providing customer support coverage Monday through Friday.</p> <p>Office location: 885 West Georgia Street, 20th Floor, Vancouver, BC, V6C 3E8, Canada</p> <h3>Cool things you’ll do</h3> <p>You'll work alongside our customers to solve complex technical challenges related to MongoDB Atlas, including cloud infrastructure, database connectivity, networking, authentication, security, performance, scalability, backup, and disaster recovery.</p> <p>You'll investigate and resolve technical issues through systematic troubleshooting, research, issue reproduction, log analysis, performance metrics, and industry-standard and internally developed diagnostic tools. You'll support customers through technical support cases, live chats, and calls, taking ownership of issues and driving them toward resolution.</p> <p>You'll provide guidance on best practices for deploying, configuring, securing, and operating MongoDB Atlas at scale. You'll collaborate with experienced Technical Services Engineers, Product Management, and Engineering teams to resolve complex technical issues and advocate for customers' needs.</p> <p>You'll also contribute to internal projects, knowledge base articles, technical documentation, diagnostic tools, and continuous improvement initiatives while expanding your expertise across the MongoDB ecosystem and emerging cloud technologies.</p> <h3>What you need</h3> <p>You should have 4+ years of relevant experience. We consider all candidates with an eye for those who are self-taught, insatiably curious, and multi-faceted, with strong technical aptitude and a passion for cloud technologies.</p> <h3>The ideal candidates should have strong technical experience in one (or more) of the following areas</h3> <ul> <li>Cloud computing and infrastructure: AWS, Microsoft Azure, or Go",
-        "salary": "",
-        "source": "ATS·Greenhouse·mongodb",
-        "id": "8d30c7d5551d62f4ed19bccc",
-        "score": 70,
-        "reasons": [
-          "description: azure + cloud engineer"
-        ]
-      },
-      {
-        "title": "Chef de division Systèmes, Réseaux et Sécurité",
-        "company": "FMPS - Fondation Marocaine du Préscolaire",
-        "url": "https://www.rekrute.com/offre-emploi-chef-de-division-systemes-reseaux-et-securite-recrutement-fmps---fondation-marocaine-du-prescolaire-rabat-189944.html",
-        "date": "24/12/2026",
-        "location": "Rabat (Maroc)",
-        "description": "les « savoirs » : - réseaux : tcp/ip, dns, dhcp, vlan, lacp, routage bgp/ospf, vpn ipsec/wireguard, agrégation multi-wan, segmentation, réseaux datacenter redondants, voip/sip ; - systèmes : linux (debian et distributions équivalentes), windows server/active directory ; sql serveur ; mysql ; maria db ; postgres ou équivalent ; - virtualisation et haute disponibilité (proxmox ve/kvm/lxc, vmware vsphere ou équivalents) ; - stockage zfs/ceph et sauvegarde (proxmox backup server ou équivalent) ; - cloud privé et infrastructures hyperconvergées ; conteneurs (docker, kubernetes), automatisation et ci/cd ; infrastructures d'ia (serveurs gpu, inférence locale de modèles) ; - connaissance des clouds publics (ovhcloud, aws, azure ) pour les besoins hybrides. - sécurité : pare-feu nouvelle génération (pfsense, fortigate ou équivalents), ids/ips, vpn, waf, durcissement linux/windows, veille cve et gestion des vulnérabilités siem, contrôle des accès ; iso/iec 27001 et loi 09-08 ; - pilotage de projets it, documentation, gestion des changements, des incidents et des sla ; jira, ms project, confluence ou outils équivalents ; - technologies et écosystèmes open source : systèmes d’exploitation, virtualisation, hyperconvergence, stockage, sauvegarde, supervision, cybersécurité, automatisation, conteneurisation, cloud privé et solutions d’intelligence artificielle auto-hébergées. les « savoir-faire » : - gouvernance it : stratégie et feuille de route d'infrastructure, gestion des services, tableaux de bord et indicateurs, coordination des prestataires ; - gestion des risques techniques et de sécurité (iso/iec 27005, ebios rm) : analyse d'impact, vulnérabilités, plans de remédiation, maîtrise des changements ; - élaboration et tests des pca/pra (iso 22301) : rpo/rto, sauvegarde 3-2-1-1-0, réplication, restauration, basculement et retour arrière ; - analyse et optimisation des performances réseau et systèmes (supervision zabbix, prometheus/grafana ou équivalents) ; pilotage des audits de sécurité, durcissement, traitement des cve et validation des correctifs ; - architecture datacenter et multisite : clusters ha, hyperconvergence ceph/zfs, san fibre channel/iscsi, nas, multipath, réseaux redondants, sauvegarde et réplication hors site ; - expertise dans l’audit, l’évaluation, la conception, l’intégration, le déploiement, la migration, la sécurisation et l’administration des solutions open source en environnement de production, ainsi que dans la mise en œuvre d’alternatives aux solutions propriétaires ; - gestion des licences et souscriptions (microsoft, virtualisation, sécurité, open source), optimisation des coûts et du tco. les « savoir-faire » comportementaux : - leadership avéré avec une capacité à motiver et à diriger des équipes ; - organisation et travail méthodique ; - réactivité et proactivité.",
-        "source": "Rekrute",
-        "offer_id": "189944",
-        "id": "b4f3664cad0ad71dd7a248e1",
-        "score": 50,
-        "reasons": [
-          "description: azure"
-        ]
-      },
-      {
-        "title": "Architecte Solution / SI (H/F)",
-        "company": "Raedy",
-        "url": "https://www.rekrute.com/offre-emploi-architecte-solution-si-hf-recrutement-raedy-paris-189952.html",
-        "date": "24/12/2026",
-        "location": "Paris (France)",
-        "description": "vous avez au moins 8 ans d'expérience en informatique, dont 3 ans en architecture de solutions ou de si. compétences requises • architecture de services, n-tiers et microservices • conception d'api : design, règles, sécurité, api management • gestion des identités et des accès (iam) • au moins un cloud public : aws, azure ou google cloud • cadre d'architecture d'entreprise (togaf ou équivalent) et urbanisation du si compétences appréciées • certification cloud ( azure solutions architect, aws solutions architect) • architecture data ou plateformes ia • connaissance d'un métier de la banque, de l'assurance ou de l'édition",
-        "source": "Rekrute",
-        "offer_id": "189952",
-        "id": "1640902b15ca111c68235e7d",
-        "score": 75,
-        "reasons": [
-          "description: azure + iam"
-        ]
-      }
-    ],
-    "last_sent_date": "2026-12-23"
+    "buffer": [],
+    "last_sent_date": "2026-12-24"
   },
   "market": {
     "week": "2026-W52",
