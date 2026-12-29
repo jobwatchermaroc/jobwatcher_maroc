@@ -2789,6 +2789,18 @@
       "score": 50,
       "seen_at": "2026-12-25T17:31:09",
       "key": "data ingenieur | cdg developpement"
+    },
+    "648accc6a4316a41137b0e3b": {
+      "source": "Rekrute",
+      "score": 75,
+      "seen_at": "2026-12-29T19:14:55",
+      "key": "concepteur developpeur net | sofrecom maroc"
+    },
+    "0949682f357733d191a20cff": {
+      "source": "Rekrute",
+      "score": 100,
+      "seen_at": "2026-12-29T19:14:55",
+      "key": "ingenieur devsecops | aba technology"
     }
   },
   "keys": {
@@ -3167,55 +3179,57 @@
     "chef de division systemes reseaux et securite | fmps fondation marocaine du prescolaire": "b4f3664cad0ad71dd7a248e1",
     "architecte solution si h f | raedy": "1640902b15ca111c68235e7d",
     "developpeur net c azure h f | raedy": "ddc425932eddeb6c3307ae8a",
-    "data ingenieur | cdg developpement": "113d32e9caf2785b51276fd8"
+    "data ingenieur | cdg developpement": "113d32e9caf2785b51276fd8",
+    "concepteur developpeur net | sofrecom maroc": "648accc6a4316a41137b0e3b",
+    "ingenieur devsecops | aba technology": "0949682f357733d191a20cff"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-29T11:44:30",
+      "last_run": "2026-12-29T19:10:07",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-29T11:45:00",
-      "last_run": "2026-12-29T11:45:00",
+      "last_ok_at": "2026-12-29T19:10:44",
+      "last_run": "2026-12-29T19:10:44",
       "last_error": "",
-      "last_ok_count": 43
+      "last_ok_count": 40
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-29T11:46:37",
+      "last_run": "2026-12-29T19:12:21",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-29T11:48:13",
+      "last_run": "2026-12-29T19:13:58",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-29T11:48:13",
+      "last_run": "2026-12-29T19:13:58",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-29T11:49:03",
-      "last_run": "2026-12-29T11:49:03",
+      "last_ok_at": "2026-12-29T19:14:55",
+      "last_run": "2026-12-29T19:14:55",
       "last_error": "",
       "last_ok_count": 1143
     }
   },
   "digest": {
     "buffer": [],
-    "last_sent_date": "2026-12-25"
+    "last_sent_date": "2026-12-29"
   },
   "market": {
     "week": "2026-W53",
@@ -3284,13 +3298,15 @@
       "0d4edb8f0d17b565f5d2d765",
       "aa4f75797069526182bd2436",
       "a534aae94bd7edd0814d4253",
-      "3baf869e9dcb8aeac878d3bb"
+      "3baf869e9dcb8aeac878d3bb",
+      "648accc6a4316a41137b0e3b",
+      "0949682f357733d191a20cff"
     ],
     "companies": {
       "CDG Developpement": 1,
       "Raedy": 9,
       "Capgemini": 1,
-      "Sofrecom Maroc": 3,
+      "Sofrecom Maroc": 4,
       "DXC - CDG": 5,
       "Hyundai (Global Engines)": 1,
       "ALTEN Maroc": 1,
@@ -3305,25 +3321,26 @@
       "Discord": 3,
       "Airbnb": 1,
       "Duolingo": 2,
-      "veepee": 2
+      "veepee": 2,
+      "Aba Technology": 1
     },
     "skills": {
-      "aws": 20,
-      "azure": 20,
-      "ci/cd": 11,
+      "aws": 21,
+      "azure": 22,
+      "ci/cd": 12,
       "cloud": 32,
       "gcp": 11,
       "iam": 5,
       "entra id": 1,
-      "terraform": 12,
-      "azure devops": 3,
-      "devops": 9,
+      "terraform": 13,
+      "azure devops": 4,
+      "devops": 10,
       "devops engineer": 3,
       "defender": 2,
       "docker": 4,
-      "security": 37,
+      "security": 38,
       "kubernetes": 13,
-      "devsecops": 1,
+      "devsecops": 2,
       "gitlab ci": 3,
       "k8s": 1,
       "infrastructure as code": 6,
@@ -3339,10 +3356,11 @@
       "platform engineer": 5,
       "site reliability": 5,
       "cloud architect": 1,
-      "identity and access management": 2
+      "identity and access management": 2,
+      "azure security": 1
     },
     "sources": {
-      "Rekrute": 21,
+      "Rekrute": 23,
       "ATS·Greenhouse·cloudflare": 6,
       "ATS·Greenhouse·datadog": 5,
       "ATS·Greenhouse·okta": 10,
@@ -3357,7 +3375,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 65,
+    "total": 67,
     "prev": {
       "week": "2026-W52",
       "companies": {
@@ -3582,6 +3600,11 @@
       "domain": "raedy.com",
       "emails": [],
       "updated_at": "2026-12-21T19:32:48"
+    },
+    "aba technology": {
+      "domain": "aba.com",
+      "emails": [],
+      "updated_at": "2026-12-29T19:16:28"
     }
   }
 }
