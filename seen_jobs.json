@@ -2801,6 +2801,12 @@
       "score": 100,
       "seen_at": "2026-12-29T19:14:55",
       "key": "ingenieur devsecops | aba technology"
+    },
+    "9e2ea62c2b26e96dc070fd25": {
+      "source": "Rekrute",
+      "score": 65,
+      "seen_at": "2026-12-30T15:00:43",
+      "key": "software engineer net cloud microservices | alten maroc"
     }
   },
   "keys": {
@@ -2809,7 +2815,7 @@
     "developpeur se full stack senior java angular | alten maroc": "d589b1d28de0c0dd41d2c319",
     "ingenieur confirme en intelligence artificielle | alten maroc": "887014eeba7a7ec903e19698",
     "specialiste en intelligence artificielle | alten maroc": "5b350ed56af6445cec9082f0",
-    "software engineer net cloud microservices | alten maroc": "d28712d63429f191960d2646",
+    "software engineer net cloud microservices | alten maroc": "9e2ea62c2b26e96dc070fd25",
     "service management run management junior cloud ops | alten maroc": "5d8045668db0668f2b087821",
     "ingenieur devops infra | perenity software": "23a823144f761000f41a6260",
     "data security analyst | cnexia tech": "e5f1bc7cc4efcc8123a2bdd1",
@@ -3187,48 +3193,65 @@
     "dreamjob_api": {
       "failures": 0,
       "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2026-12-30T07:01:05",
+      "last_run": "2026-12-30T14:55:53",
       "last_error": "",
       "last_ok_count": 60
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2026-12-30T07:01:42",
-      "last_run": "2026-12-30T07:01:42",
+      "last_ok_at": "2026-12-30T14:56:37",
+      "last_run": "2026-12-30T14:56:37",
       "last_error": "",
-      "last_ok_count": 40
+      "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-30T07:03:18",
+      "last_run": "2026-12-30T14:58:14",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
       "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2026-12-30T07:03:54",
+      "last_run": "2026-12-30T14:59:51",
       "last_error": "",
       "last_ok_count": 30
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2026-12-30T07:03:54",
+      "last_run": "2026-12-30T14:59:51",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-30T07:04:50",
-      "last_run": "2026-12-30T07:04:50",
+      "last_ok_at": "2026-12-30T15:00:43",
+      "last_run": "2026-12-30T15:00:43",
       "last_error": "",
-      "last_ok_count": 1143
+      "last_ok_count": 1142
     }
   },
   "digest": {
-    "buffer": [],
+    "buffer": [
+      {
+        "title": "Software Engineer.NET – Cloud & Microservices",
+        "company": "ALTEN Maroc",
+        "url": "https://www.rekrute.com/offre-emploi-software-engineer.net-cloud-microservices-recrutement-alten-maroc-rabat-190097.html",
+        "date": "30/12/2026",
+        "location": "Rabat (Maroc)",
+        "description": "• compréhension des flux de données véhicule → cloud (notions générales).",
+        "source": "Rekrute",
+        "offer_id": "190097",
+        "id": "9e2ea62c2b26e96dc070fd25",
+        "score": 65,
+        "reasons": [
+          "cloud",
+          "description: cloud"
+        ]
+      }
+    ],
     "last_sent_date": "2026-12-29"
   },
   "market": {
@@ -3300,7 +3323,8 @@
       "a534aae94bd7edd0814d4253",
       "3baf869e9dcb8aeac878d3bb",
       "648accc6a4316a41137b0e3b",
-      "0949682f357733d191a20cff"
+      "0949682f357733d191a20cff",
+      "9e2ea62c2b26e96dc070fd25"
     ],
     "companies": {
       "CDG Developpement": 1,
@@ -3309,7 +3333,7 @@
       "Sofrecom Maroc": 4,
       "DXC - CDG": 5,
       "Hyundai (Global Engines)": 1,
-      "ALTEN Maroc": 1,
+      "ALTEN Maroc": 2,
       "Cloudflare": 6,
       "Datadog": 5,
       "Okta": 10,
@@ -3328,7 +3352,7 @@
       "aws": 21,
       "azure": 22,
       "ci/cd": 12,
-      "cloud": 32,
+      "cloud": 33,
       "gcp": 11,
       "iam": 5,
       "entra id": 1,
@@ -3360,7 +3384,7 @@
       "azure security": 1
     },
     "sources": {
-      "Rekrute": 23,
+      "Rekrute": 24,
       "ATS·Greenhouse·cloudflare": 6,
       "ATS·Greenhouse·datadog": 5,
       "ATS·Greenhouse·okta": 10,
@@ -3375,7 +3399,7 @@
       "ATS·Lever·veepee": 2
     },
     "salaries": [],
-    "total": 67,
+    "total": 68,
     "prev": {
       "week": "2026-W52",
       "companies": {
