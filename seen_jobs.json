@@ -2807,6 +2807,12 @@
       "score": 65,
       "seen_at": "2026-12-30T15:00:43",
       "key": "software engineer net cloud microservices | alten maroc"
+    },
+    "d785501cb22e8c9c44f35d95": {
+      "source": "Dreamjob",
+      "score": 65,
+      "seen_at": "2027-01-01T18:13:56",
+      "key": "sofrecom maroc embauche 9 profils en cloud data et securite a rabat et casablanca"
     }
   },
   "keys": {
@@ -3187,55 +3193,56 @@
     "developpeur net c azure h f | raedy": "ddc425932eddeb6c3307ae8a",
     "data ingenieur | cdg developpement": "113d32e9caf2785b51276fd8",
     "concepteur developpeur net | sofrecom maroc": "648accc6a4316a41137b0e3b",
-    "ingenieur devsecops | aba technology": "0949682f357733d191a20cff"
+    "ingenieur devsecops | aba technology": "0949682f357733d191a20cff",
+    "sofrecom maroc embauche 9 profils en cloud data et securite a rabat et casablanca": "d785501cb22e8c9c44f35d95"
   },
   "health": {
     "dreamjob_api": {
       "failures": 0,
-      "last_ok_at": "2026-12-12T10:08:49",
-      "last_run": "2027-01-01T10:10:52",
+      "last_ok_at": "2027-01-01T18:09:52",
+      "last_run": "2027-01-01T18:09:52",
       "last_error": "",
-      "last_ok_count": 60
+      "last_ok_count": 50
     },
     "rekrute": {
       "failures": 0,
-      "last_ok_at": "2027-01-01T10:11:29",
-      "last_run": "2027-01-01T10:11:29",
+      "last_ok_at": "2027-01-01T18:10:31",
+      "last_run": "2027-01-01T18:10:31",
       "last_error": "",
       "last_ok_count": 41
     },
     "indeed": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2027-01-01T10:13:07",
+      "last_run": "2027-01-01T18:12:08",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:30"
     },
     "dreamjob": {
       "failures": 0,
-      "last_ok_at": "2026-12-18T01:37:53",
-      "last_run": "2027-01-01T10:14:44",
+      "last_ok_at": "2027-01-01T18:13:12",
+      "last_run": "2027-01-01T18:13:12",
       "last_error": "",
-      "last_ok_count": 30
+      "last_ok_count": 116
     },
     "google_xray": {
       "failures": 0,
       "last_ok_at": "",
-      "last_run": "2027-01-01T10:14:44",
+      "last_run": "2027-01-01T18:13:12",
       "last_error": "",
       "last_alert_at": "2026-08-04T09:19:31"
     },
     "ats_api": {
       "failures": 0,
-      "last_ok_at": "2027-01-01T10:15:31",
-      "last_run": "2027-01-01T10:15:31",
+      "last_ok_at": "2027-01-01T18:13:56",
+      "last_run": "2027-01-01T18:13:56",
       "last_error": "",
       "last_ok_count": 1143
     }
   },
   "digest": {
     "buffer": [],
-    "last_sent_date": "2026-12-30"
+    "last_sent_date": "2027-01-01"
   },
   "market": {
     "week": "2026-W53",
@@ -3307,7 +3314,17 @@
       "3baf869e9dcb8aeac878d3bb",
       "648accc6a4316a41137b0e3b",
       "0949682f357733d191a20cff",
-      "9e2ea62c2b26e96dc070fd25"
+      "9e2ea62c2b26e96dc070fd25",
+      "66bce95b9409453999441e3b",
+      "d785501cb22e8c9c44f35d95",
+      "900cfacd200f7368ed296e29",
+      "e7832135a0c44d42900c38d1",
+      "29012cf3af675dc641b65f17",
+      "af97816a2d1dc09c4d1726f0",
+      "c05d01175fd770a286b1fea3",
+      "3dc51c69ba9fbf2202e6952b",
+      "ca5c6b2a684c63b24757df22",
+      "234c272464b98400d3031de5"
     ],
     "companies": {
       "CDG Developpement": 1,
@@ -3329,25 +3346,26 @@
       "Airbnb": 1,
       "Duolingo": 2,
       "veepee": 2,
-      "Aba Technology": 1
+      "Aba Technology": 1,
+      "Inconnu": 10
     },
     "skills": {
-      "aws": 21,
-      "azure": 22,
+      "aws": 22,
+      "azure": 23,
       "ci/cd": 12,
-      "cloud": 33,
-      "gcp": 11,
+      "cloud": 39,
+      "gcp": 12,
       "iam": 5,
       "entra id": 1,
       "terraform": 13,
       "azure devops": 4,
-      "devops": 10,
-      "devops engineer": 3,
+      "devops": 13,
+      "devops engineer": 5,
       "defender": 2,
       "docker": 4,
-      "security": 38,
+      "security": 42,
       "kubernetes": 13,
-      "devsecops": 2,
+      "devsecops": 3,
       "gitlab ci": 3,
       "k8s": 1,
       "infrastructure as code": 6,
@@ -3379,10 +3397,11 @@
       "ATS·Greenhouse·discord": 3,
       "ATS·Greenhouse·airbnb": 1,
       "ATS·Greenhouse·duolingo": 2,
-      "ATS·Lever·veepee": 2
+      "ATS·Lever·veepee": 2,
+      "Dreamjob": 10
     },
     "salaries": [],
-    "total": 68,
+    "total": 78,
     "prev": {
       "week": "2026-W52",
       "companies": {
